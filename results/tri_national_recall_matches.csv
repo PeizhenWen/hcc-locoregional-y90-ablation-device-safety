@@ -1,0 +1,16 @@
+partner_agency,brand_key,platform,partner_title,partner_date,matched_fda,fda_res_event,fda_date_initiated,fda_root_cause,signed_lag_partner_minus_fda_days,duplicate_fda_event,within_30d
+Canada_HC,Embosphere_Microspheres,DEB_TACE_Embolic,Embosphere® Microspheres-Syringe,2026-08-19,1,99541,2026-08-10,Process control,9.0,0,1
+Canada_HC,Emprint_Antenna,MWA,Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2018-11-16),2018-11-16,1,81595,2018-11-15,Nonconforming Material/Component,1.0,0,1
+Canada_HC,Emprint_Antenna,MWA,Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2019-03-28),2019-03-28,1,81595,2018-11-15,Nonconforming Material/Component,133.0,1,0
+Canada_HC,Solero_Generator,MWA,Solero Generator (2021-07-20),2021-07-20,1,88444,2021-07-20,Software design,0.0,0,1
+Canada_HC,Solero_MTA_Applicator,MWA,Solero MTA System and Solero Microwave Tissue Ablation Applicator (2019-04-16),2019-04-16,1,82743,2019-04-17,Device Design,-1.0,0,1
+Canada_HC,TheraSphere_AdminSet,Y90_TARE,THERASPHERE ADMINISTRATION SET (2021-07-23),2021-07-23,1,88369,2021-07-23,Component change control,0.0,0,1
+UK_MHRA,LifePearl_Microspheres,DEB_TACE_Embolic,MicroVention: LIFEPEARL Drug Elutable Microspheres,2025-06-17,1,96915,2025-05-29,Device Design,19.0,0,1
+UK_MHRA,LifePearl_Microspheres,DEB_TACE_Embolic,TERUMO: LifePearl® microspheres,2019-03-04,0,,,,,0,0
+UK_MHRA,BeadBlock_Microspheres,DEB_TACE_Embolic,Biocompatibles UK: Bead Block (Embolic Bead),2015-02-13,0,,,,,0,0
+UK_MHRA,Solero_MTA_Applicator,MWA,AngioDynamics: Solero MTA System and Solero MTA Applicator,2019-06-10,1,82743,2019-04-17,Device Design,54.0,0,0
+UK_MHRA,Emprint_Antenna,MWA,Covidien (Medtronic): Emprint Percutaneous Ablation Antenna,2017-08-21,1,79075,2017-08-07,Device Design,14.0,0,1
+UK_MHRA,Emprint_Antenna,MWA,Medtronic: Emprint Ablation Catheter Antenna Kit,2021-10-11,1,88817,2021-09-29,Process control,12.0,0,1
+UK_MHRA,TheraSphere_AdminSet,Y90_TARE,Boston Scientific: TheraSphere Administration Sets,2021-08-09,1,88369,2021-07-23,Component change control,17.0,0,1
+UK_MHRA,Emprint_Antenna,MWA,Covidien: Emprint™ Percutaneous Antenna,2016-03-07,1,73438,2016-02-23,Nonconforming Material/Component,13.0,0,1
+UK_MHRA,Amica_MWA,MWA,HS: AMICA GEN,2017-04-24,0,,,,,0,0

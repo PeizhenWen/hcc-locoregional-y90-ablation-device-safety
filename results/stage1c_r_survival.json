@@ -1,0 +1,29 @@
+{
+  "n": 236,
+  "events": 15,
+  "logrank_3plat_p": 0.2978,
+  "coefs": [
+    {
+      "exp(coef)": 0.741,
+      "exp(-coef)": 1.3495,
+      "lower .95": 0.23,
+      "upper .95": 2.3869,
+      "_row": "platformNEY"
+    },
+    {
+      "exp(coef)": 0.2661,
+      "exp(-coef)": 3.758,
+      "lower .95": 0.0334,
+      "upper .95": 2.1201,
+      "_row": "platformGEI_Ablation"
+    },
+    {
+      "exp(coef)": 2.0736,
+      "exp(-coef)": 0.4822,
+      "lower .95": 0.7021,
+      "upper .95": 6.1245,
+      "_row": "modern"
+    }
+  ],
+  "pvals": [0.6155, 0.2112, 0.1869]
+}

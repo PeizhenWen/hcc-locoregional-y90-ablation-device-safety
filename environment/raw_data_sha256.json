@@ -1,0 +1,128 @@
+{
+  "topic_id": "study",
+  "generated_utc": "2026-12-14T08:34:52Z",
+  "n_files": 24,
+  "total_mb": 14.056,
+  "files": [
+    {
+      "rel_path": "primary/fda_510k_gei_ablation.json",
+      "bytes": 2185741,
+      "sha256": "86870c97456f39d916d018b8f9132a3ba8e913f25a1ff1f74369b27e4d59eee4"
+    },
+    {
+      "rel_path": "primary/fda_510k_krd.json",
+      "bytes": 815068,
+      "sha256": "7ee7dfd75401382a774c7f7320e756d5bb1817f2a77cb45ad0f8836247dd0404"
+    },
+    {
+      "rel_path": "primary/fda_510k_ney.json",
+      "bytes": 212662,
+      "sha256": "065d9d6694770e1067d099d563fb97dd69824276dd41a267d79b0206558c010d"
+    },
+    {
+      "rel_path": "primary/fda_enforcement_4platforms.json",
+      "bytes": 19743,
+      "sha256": "2fb0dd3193935e86d388cb5bc6c04f9c23d3ad75d5bb5dc3617379cbd776dff7"
+    },
+    {
+      "rel_path": "primary/fda_pma_naw.json",
+      "bytes": 49192,
+      "sha256": "ce8a361d019bc3776bc39b87cceb5dd01fd8c8f1d60f2c45eb4360bd67a2f022"
+    },
+    {
+      "rel_path": "primary/fda_recall_gei_ablation.json",
+      "bytes": 6108353,
+      "sha256": "16d70c73892c9f5f79303478f8e89d05fc22eac4b59431b0ff42305d26b732cb"
+    },
+    {
+      "rel_path": "primary/fda_recall_krd.json",
+      "bytes": 343116,
+      "sha256": "a2dda9abf5298ee866e37c4f2b5a64dca55ab0bbd4f4d8bf04fe1e4939e06815"
+    },
+    {
+      "rel_path": "primary/fda_recall_naw.json",
+      "bytes": 12612,
+      "sha256": "4ba09912242c9cf557fe97e39eb675045ad7ed229f53f1a1998d26ef977b7510"
+    },
+    {
+      "rel_path": "primary/fda_recall_ney.json",
+      "bytes": 171239,
+      "sha256": "f676bacbfebd5dd75f4d9ff57c36094d7f5ea353f113ef37294cc276311c5f96"
+    },
+    {
+      "rel_path": "primary/maude_dc_lc_bead.json.gz",
+      "bytes": 290149,
+      "sha256": "6beacd1ce3da52cbdaa2dd4538d36ced1cd8f67c4ee3ee77138a50dfca97150c"
+    },
+    {
+      "rel_path": "primary/maude_gei_hepatic_ablation.json.gz",
+      "bytes": 573284,
+      "sha256": "294b2098af1a9df606d4b7104eefa6c34a32d52d6e259ea2fc5d4ced23e752d8"
+    },
+    {
+      "rel_path": "primary/maude_gei_hepatic_ablation_full.json.gz",
+      "bytes": 608458,
+      "sha256": "25f586e91f269fb23f897a77833a488d83506e77abb2349df3e0c482464e6e14"
+    },
+    {
+      "rel_path": "primary/maude_krd_hepatic.json.gz",
+      "bytes": 509070,
+      "sha256": "8554152601fc58a2fb4e5aecc19ebef49bc0fe119297ad70d3908f69c468f272"
+    },
+    {
+      "rel_path": "primary/maude_naw_y90.json.gz",
+      "bytes": 560805,
+      "sha256": "df7c8bdc2c167518d38969042624196853f258421e589921b17bfccd38ab86a1"
+    },
+    {
+      "rel_path": "primary/maude_ney_hepatic.json.gz",
+      "bytes": 568222,
+      "sha256": "9c0523cc0877c551aeace51b4750faa8e689c55acd1d2616bfd403eb0ba8ac82"
+    },
+    {
+      "rel_path": "primary/maude_therasphere_sirspheres.json.gz",
+      "bytes": 625027,
+      "sha256": "cdca490d563c33c8a5307edef38b15ca95c950b691f9f4ad2f11a15b06b554ed"
+    },
+    {
+      "rel_path": "validation/ctgov_5_pivotal_locoregional_rcts.json",
+      "bytes": 273734,
+      "sha256": "a06933ce40382b29cffdda035bac524a71f4f4b0bbb9b5b88007098548cbf0a6"
+    },
+    {
+      "rel_path": "validation/ctgov_5_pivotal_rcts_full_stage1.json",
+      "bytes": 221547,
+      "sha256": "890566f13af80f89cb2b1cc8b4ad9c9e92c9e435ad071c362f18e8c470f3af2f"
+    },
+    {
+      "rel_path": "validation/ctgov_locoregional_hcc_pool.json.gz",
+      "bytes": 349076,
+      "sha256": "474297e7e29849862ecdca94255318a4071ff97d7a9c306e0b90779c9f2e1543"
+    },
+    {
+      "rel_path": "validation/health_canada_liver_directed_recalls.json.gz",
+      "bytes": 40350,
+      "sha256": "baf7ace4f25e1f41ee7aa49958f495a0d14b30e241ab1d0bbdf0c2f9328b03ee"
+    },
+    {
+      "rel_path": "validation/health_canada_recalls_recent.json",
+      "bytes": 13053,
+      "sha256": "2a80b1b804b21fff941c5d41b62f7b0d69749be36b8b600d653be04fd804b383"
+    },
+    {
+      "rel_path": "validation/pubmed_pivotal_rct_abstracts.json",
+      "bytes": 12580,
+      "sha256": "538ebaf30269b2a9f208e1860b91cb7dafbdf54a1e5810e8942007bdac9a92e8"
+    },
+    {
+      "rel_path": "validation/uk_mhra_liver_directed_details.json.gz",
+      "bytes": 4706,
+      "sha256": "41d2e796d9aa6043c84cd050192b89ba4ce36a654c37a5e28810126121fa1c5f"
+    },
+    {
+      "rel_path": "validation/uk_mhra_locoregional_alerts.json",
+      "bytes": 171521,
+      "sha256": "7f6920557e80bc6a2a2688e36ca4731c300121ecab4a1c26f1db251452f0cedd"
+    }
+  ]
+}

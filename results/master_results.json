@@ -1,0 +1,5422 @@
+{
+  "study": "Study — Locoregional Liver-Directed Therapy Device Safety Architecture",
+  "generated_utc": "2026-12-14T17:08:22Z",
+  "maude_cutoffs": {
+    "core_3_updated": "2026-11-25",
+    "gei_full_census_updated": "2026-12-09"
+  },
+  "cohort_counts": {
+    "raw_per_platform": {
+      "NAW": 587,
+      "KRD": 526,
+      "NEY": 724,
+      "GEI": 1059
+    },
+    "exact_4platform_union": 2895,
+    "overlap_count": 1,
+    "overlap_details": [
+      {
+        "mdr_report_key": "2181278",
+        "first_platform": "NEY",
+        "second_platform": "GEI"
+      }
+    ],
+    "nonliver_excluded_n": 2,
+    "symmetric_narrative_present_n": 2815,
+    "hcc_explicit_n": 486,
+    "mcrc_other_liver_n": 176,
+    "spontaneous_clinical_n": 2465,
+    "literature_surveillance_n": 430,
+    "y90_brand_inclusive_n": 732,
+    "dc_lc_bead_brand_n": 209
+  },
+  "platform_summary": {
+    "NAW": {
+      "n": 587,
+      "Death": 142,
+      "Injury": 368,
+      "Malfunction": 31,
+      "Other_or_Blank": 46,
+      "cfs_pct": 24.19,
+      "cfs_ci95": [
+        20.9,
+        27.82
+      ],
+      "severe_harm_share_pct": 94.27,
+      "severe_harm_ci95": [
+        91.98,
+        95.93
+      ],
+      "malfunction_share_pct": 5.28,
+      "malfunction_ci95": [
+        3.75,
+        7.4
+      ],
+      "injury_to_malfunction_ratio": 11.87,
+      "harm_to_malfunction_ratio": 16.45,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 27.84,
+      "collider_death_ci95": [
+        24.13,
+        31.89
+      ],
+      "liver_narrative_pct": 86.4,
+      "hcc_explicit_n": 185,
+      "hcc_explicit_pct": 31.5,
+      "literature_n": 90,
+      "literature_pct": 15.3,
+      "mfr_report_pct": 96.9
+    },
+    "KRD": {
+      "n": 526,
+      "Death": 44,
+      "Injury": 301,
+      "Malfunction": 176,
+      "Other_or_Blank": 5,
+      "cfs_pct": 8.37,
+      "cfs_ci95": [
+        6.29,
+        11.04
+      ],
+      "severe_harm_share_pct": 66.22,
+      "severe_harm_ci95": [
+        62.05,
+        70.15
+      ],
+      "malfunction_share_pct": 33.46,
+      "malfunction_ci95": [
+        29.56,
+        37.6
+      ],
+      "injury_to_malfunction_ratio": 1.71,
+      "harm_to_malfunction_ratio": 1.96,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 12.75,
+      "collider_death_ci95": [
+        9.64,
+        16.69
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 87,
+      "hcc_explicit_pct": 16.5,
+      "literature_n": 94,
+      "literature_pct": 17.9,
+      "mfr_report_pct": 95.8
+    },
+    "NEY": {
+      "n": 724,
+      "Death": 29,
+      "Injury": 340,
+      "Malfunction": 354,
+      "Other_or_Blank": 1,
+      "cfs_pct": 4.01,
+      "cfs_ci95": [
+        2.8,
+        5.69
+      ],
+      "severe_harm_share_pct": 51.04,
+      "severe_harm_ci95": [
+        47.4,
+        54.67
+      ],
+      "malfunction_share_pct": 48.9,
+      "malfunction_ci95": [
+        45.27,
+        52.53
+      ],
+      "injury_to_malfunction_ratio": 0.96,
+      "harm_to_malfunction_ratio": 1.04,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 7.86,
+      "collider_death_ci95": [
+        5.53,
+        11.06
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 77,
+      "hcc_explicit_pct": 10.6,
+      "literature_n": 124,
+      "literature_pct": 17.1,
+      "mfr_report_pct": 94.9
+    },
+    "GEI": {
+      "n": 1058,
+      "Death": 39,
+      "Injury": 416,
+      "Malfunction": 582,
+      "Other_or_Blank": 21,
+      "cfs_pct": 3.69,
+      "cfs_ci95": [
+        2.71,
+        5.0
+      ],
+      "severe_harm_share_pct": 43.88,
+      "severe_harm_ci95": [
+        40.88,
+        46.91
+      ],
+      "malfunction_share_pct": 55.01,
+      "malfunction_ci95": [
+        52.0,
+        57.98
+      ],
+      "injury_to_malfunction_ratio": 0.71,
+      "harm_to_malfunction_ratio": 0.78,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 8.57,
+      "collider_death_ci95": [
+        6.33,
+        11.5
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 137,
+      "hcc_explicit_pct": 12.9,
+      "literature_n": 122,
+      "literature_pct": 11.5,
+      "mfr_report_pct": 98.0
+    },
+    "ALL_4_UNION": {
+      "n": 2895,
+      "Death": 254,
+      "Injury": 1425,
+      "Malfunction": 1143,
+      "Other_or_Blank": 73,
+      "cfs_pct": 8.77,
+      "cfs_ci95": [
+        7.8,
+        9.86
+      ],
+      "severe_harm_share_pct": 59.5,
+      "severe_harm_ci95": [
+        57.67,
+        61.29
+      ],
+      "malfunction_share_pct": 39.48,
+      "malfunction_ci95": [
+        37.72,
+        41.28
+      ],
+      "injury_to_malfunction_ratio": 1.25,
+      "harm_to_malfunction_ratio": 1.47,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 15.13,
+      "collider_death_ci95": [
+        13.49,
+        16.92
+      ],
+      "liver_narrative_pct": 97.2,
+      "hcc_explicit_n": 486,
+      "hcc_explicit_pct": 16.8,
+      "literature_n": 430,
+      "literature_pct": 14.9,
+      "mfr_report_pct": 96.6
+    }
+  },
+  "subtype_summary": {
+    "GEI_Miscoded_MWA": {
+      "n": 69,
+      "Death": 0,
+      "Injury": 39,
+      "Malfunction": 30,
+      "Other_or_Blank": 0,
+      "cfs_pct": 0.0,
+      "cfs_ci95": [
+        0.0,
+        5.27
+      ],
+      "severe_harm_share_pct": 56.52,
+      "severe_harm_ci95": [
+        44.79,
+        67.57
+      ],
+      "malfunction_share_pct": 43.48,
+      "malfunction_ci95": [
+        32.43,
+        55.21
+      ],
+      "injury_to_malfunction_ratio": 1.3,
+      "harm_to_malfunction_ratio": 1.3,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 0.0,
+      "collider_death_ci95": [
+        0.0,
+        8.97
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 11,
+      "hcc_explicit_pct": 15.9,
+      "literature_n": 2,
+      "literature_pct": 2.9,
+      "mfr_report_pct": 95.7
+    },
+    "GEI_Other_Ablation": {
+      "n": 180,
+      "Death": 11,
+      "Injury": 112,
+      "Malfunction": 51,
+      "Other_or_Blank": 6,
+      "cfs_pct": 6.11,
+      "cfs_ci95": [
+        3.45,
+        10.61
+      ],
+      "severe_harm_share_pct": 70.69,
+      "severe_harm_ci95": [
+        63.54,
+        76.95
+      ],
+      "malfunction_share_pct": 28.33,
+      "malfunction_ci95": [
+        22.26,
+        35.32
+      ],
+      "injury_to_malfunction_ratio": 2.2,
+      "harm_to_malfunction_ratio": 2.41,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 8.94,
+      "collider_death_ci95": [
+        5.07,
+        15.31
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 72,
+      "hcc_explicit_pct": 40.0,
+      "literature_n": 94,
+      "literature_pct": 52.2,
+      "mfr_report_pct": 98.3
+    },
+    "GEI_Pure_RFA": {
+      "n": 809,
+      "Death": 28,
+      "Injury": 265,
+      "Malfunction": 501,
+      "Other_or_Blank": 15,
+      "cfs_pct": 3.46,
+      "cfs_ci95": [
+        2.41,
+        4.96
+      ],
+      "severe_harm_share_pct": 36.9,
+      "severe_harm_ci95": [
+        33.62,
+        40.31
+      ],
+      "malfunction_share_pct": 61.93,
+      "malfunction_ci95": [
+        58.53,
+        65.21
+      ],
+      "injury_to_malfunction_ratio": 0.53,
+      "harm_to_malfunction_ratio": 0.58,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 9.56,
+      "collider_death_ci95": [
+        6.69,
+        13.46
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 54,
+      "hcc_explicit_pct": 6.7,
+      "literature_n": 26,
+      "literature_pct": 3.2,
+      "mfr_report_pct": 98.1
+    },
+    "KRD_Coil_VascularPlug": {
+      "n": 295,
+      "Death": 10,
+      "Injury": 145,
+      "Malfunction": 140,
+      "Other_or_Blank": 0,
+      "cfs_pct": 3.39,
+      "cfs_ci95": [
+        1.85,
+        6.13
+      ],
+      "severe_harm_share_pct": 52.54,
+      "severe_harm_ci95": [
+        46.85,
+        58.17
+      ],
+      "malfunction_share_pct": 47.46,
+      "malfunction_ci95": [
+        41.83,
+        53.15
+      ],
+      "injury_to_malfunction_ratio": 1.04,
+      "harm_to_malfunction_ratio": 1.11,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 6.45,
+      "collider_death_ci95": [
+        3.54,
+        11.47
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 15,
+      "hcc_explicit_pct": 5.1,
+      "literature_n": 43,
+      "literature_pct": 14.6,
+      "mfr_report_pct": 95.3
+    },
+    "KRD_Microsphere_Bead": {
+      "n": 156,
+      "Death": 33,
+      "Injury": 108,
+      "Malfunction": 11,
+      "Other_or_Blank": 4,
+      "cfs_pct": 21.15,
+      "cfs_ci95": [
+        15.48,
+        28.22
+      ],
+      "severe_harm_share_pct": 92.76,
+      "severe_harm_ci95": [
+        87.51,
+        95.91
+      ],
+      "malfunction_share_pct": 7.05,
+      "malfunction_ci95": [
+        3.98,
+        12.18
+      ],
+      "injury_to_malfunction_ratio": 9.82,
+      "harm_to_malfunction_ratio": 12.82,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 23.4,
+      "collider_death_ci95": [
+        17.18,
+        31.04
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 67,
+      "hcc_explicit_pct": 42.9,
+      "literature_n": 41,
+      "literature_pct": 26.3,
+      "mfr_report_pct": 96.2
+    },
+    "KRD_Other_Embolic": {
+      "n": 75,
+      "Death": 1,
+      "Injury": 48,
+      "Malfunction": 25,
+      "Other_or_Blank": 1,
+      "cfs_pct": 1.33,
+      "cfs_ci95": [
+        0.24,
+        7.17
+      ],
+      "severe_harm_share_pct": 66.22,
+      "severe_harm_ci95": [
+        54.88,
+        75.95
+      ],
+      "malfunction_share_pct": 33.33,
+      "malfunction_ci95": [
+        23.71,
+        44.58
+      ],
+      "injury_to_malfunction_ratio": 1.92,
+      "harm_to_malfunction_ratio": 1.96,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 2.04,
+      "collider_death_ci95": [
+        0.36,
+        10.69
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 5,
+      "hcc_explicit_pct": 6.7,
+      "literature_n": 10,
+      "literature_pct": 13.3,
+      "mfr_report_pct": 97.3
+    },
+    "NEY_Hepatic_MWA": {
+      "n": 724,
+      "Death": 29,
+      "Injury": 340,
+      "Malfunction": 354,
+      "Other_or_Blank": 1,
+      "cfs_pct": 4.01,
+      "cfs_ci95": [
+        2.8,
+        5.69
+      ],
+      "severe_harm_share_pct": 51.04,
+      "severe_harm_ci95": [
+        47.4,
+        54.67
+      ],
+      "malfunction_share_pct": 48.9,
+      "malfunction_ci95": [
+        45.27,
+        52.53
+      ],
+      "injury_to_malfunction_ratio": 0.96,
+      "harm_to_malfunction_ratio": 1.04,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 7.86,
+      "collider_death_ci95": [
+        5.53,
+        11.06
+      ],
+      "liver_narrative_pct": 100.0,
+      "hcc_explicit_n": 77,
+      "hcc_explicit_pct": 10.6,
+      "literature_n": 124,
+      "literature_pct": 17.1,
+      "mfr_report_pct": 94.9
+    },
+    "Other_Y90": {
+      "n": 4,
+      "Death": 1,
+      "Injury": 0,
+      "Malfunction": 3,
+      "Other_or_Blank": 0,
+      "cfs_pct": 25.0,
+      "cfs_ci95": [
+        4.56,
+        69.94
+      ],
+      "severe_harm_share_pct": 25.0,
+      "severe_harm_ci95": [
+        4.56,
+        69.94
+      ],
+      "malfunction_share_pct": 75.0,
+      "malfunction_ci95": [
+        30.06,
+        95.44
+      ],
+      "injury_to_malfunction_ratio": 0.0,
+      "harm_to_malfunction_ratio": 0.33,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 100.0,
+      "collider_death_ci95": [
+        20.65,
+        100.0
+      ],
+      "liver_narrative_pct": 50.0,
+      "hcc_explicit_n": 2,
+      "hcc_explicit_pct": 50.0,
+      "literature_n": 0,
+      "literature_pct": 0.0,
+      "mfr_report_pct": 50.0
+    },
+    "SIR_Spheres_Resin": {
+      "n": 57,
+      "Death": 15,
+      "Injury": 31,
+      "Malfunction": 8,
+      "Other_or_Blank": 3,
+      "cfs_pct": 26.32,
+      "cfs_ci95": [
+        16.65,
+        38.98
+      ],
+      "severe_harm_share_pct": 85.19,
+      "severe_harm_ci95": [
+        73.4,
+        92.3
+      ],
+      "malfunction_share_pct": 14.04,
+      "malfunction_ci95": [
+        7.29,
+        25.32
+      ],
+      "injury_to_malfunction_ratio": 3.88,
+      "harm_to_malfunction_ratio": 5.75,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 32.61,
+      "collider_death_ci95": [
+        20.87,
+        47.03
+      ],
+      "liver_narrative_pct": 64.9,
+      "hcc_explicit_n": 10,
+      "hcc_explicit_pct": 17.5,
+      "literature_n": 0,
+      "literature_pct": 0.0,
+      "mfr_report_pct": 87.7
+    },
+    "TheraSphere_Glass": {
+      "n": 526,
+      "Death": 126,
+      "Injury": 337,
+      "Malfunction": 20,
+      "Other_or_Blank": 43,
+      "cfs_pct": 23.95,
+      "cfs_ci95": [
+        20.5,
+        27.78
+      ],
+      "severe_harm_share_pct": 95.86,
+      "severe_harm_ci95": [
+        93.69,
+        97.3
+      ],
+      "malfunction_share_pct": 3.8,
+      "malfunction_ci95": [
+        2.47,
+        5.8
+      ],
+      "injury_to_malfunction_ratio": 16.85,
+      "harm_to_malfunction_ratio": 23.15,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 27.21,
+      "collider_death_ci95": [
+        23.36,
+        31.44
+      ],
+      "liver_narrative_pct": 89.0,
+      "hcc_explicit_n": 173,
+      "hcc_explicit_pct": 32.9,
+      "literature_n": 90,
+      "literature_pct": 17.1,
+      "mfr_report_pct": 98.3
+    }
+  },
+  "brand_forensic_summary": {
+    "Y90_Brand_Inclusive_All": {
+      "n": 732,
+      "Death": 173,
+      "Injury": 458,
+      "Malfunction": 33,
+      "Other_or_Blank": 68,
+      "cfs_pct": 23.63,
+      "cfs_ci95": [
+        20.7,
+        26.84
+      ],
+      "severe_harm_share_pct": 95.03,
+      "severe_harm_ci95": [
+        93.1,
+        96.44
+      ],
+      "malfunction_share_pct": 4.51,
+      "malfunction_ci95": [
+        3.23,
+        6.26
+      ],
+      "injury_to_malfunction_ratio": 13.88,
+      "harm_to_malfunction_ratio": 19.12,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 27.42,
+      "collider_death_ci95": [
+        24.08,
+        31.03
+      ],
+      "liver_narrative_pct": 85.4,
+      "hcc_explicit_n": 214,
+      "hcc_explicit_pct": 29.2,
+      "literature_n": 94,
+      "literature_pct": 12.8,
+      "mfr_report_pct": 90.0
+    },
+    "Y90_Brand_TheraSphere": {
+      "n": 667,
+      "Death": 158,
+      "Injury": 426,
+      "Malfunction": 24,
+      "Other_or_Blank": 59,
+      "cfs_pct": 23.69,
+      "cfs_ci95": [
+        20.62,
+        27.06
+      ],
+      "severe_harm_share_pct": 96.05,
+      "severe_harm_ci95": [
+        94.19,
+        97.33
+      ],
+      "malfunction_share_pct": 3.6,
+      "malfunction_ci95": [
+        2.43,
+        5.3
+      ],
+      "injury_to_malfunction_ratio": 17.75,
+      "harm_to_malfunction_ratio": 24.33,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 27.05,
+      "collider_death_ci95": [
+        23.61,
+        30.8
+      ],
+      "liver_narrative_pct": 87.1,
+      "hcc_explicit_n": 203,
+      "hcc_explicit_pct": 30.4,
+      "literature_n": 94,
+      "literature_pct": 14.1,
+      "mfr_report_pct": 90.4
+    },
+    "Y90_Brand_SIRSpheres": {
+      "n": 65,
+      "Death": 15,
+      "Injury": 32,
+      "Malfunction": 9,
+      "Other_or_Blank": 9,
+      "cfs_pct": 23.08,
+      "cfs_ci95": [
+        14.51,
+        34.64
+      ],
+      "severe_harm_share_pct": 83.93,
+      "severe_harm_ci95": [
+        72.19,
+        91.31
+      ],
+      "malfunction_share_pct": 13.85,
+      "malfunction_ci95": [
+        7.46,
+        24.27
+      ],
+      "injury_to_malfunction_ratio": 3.56,
+      "harm_to_malfunction_ratio": 5.22,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 31.91,
+      "collider_death_ci95": [
+        20.4,
+        46.17
+      ],
+      "liver_narrative_pct": 67.7,
+      "hcc_explicit_n": 11,
+      "hcc_explicit_pct": 16.9,
+      "literature_n": 0,
+      "literature_pct": 0.0,
+      "mfr_report_pct": 86.2
+    },
+    "Y90_Brand_ProductCodes": {
+      "NAW": 577,
+      "KXK": 131,
+      "IWA": 11,
+      "NIK": 1,
+      "IWB": 7,
+      "KRD": 1,
+      "HCG": 2,
+      "KPQ": 1,
+      "IWJ": 1
+    },
+    "DC_LC_Bead_All": {
+      "n": 209,
+      "Death": 60,
+      "Injury": 102,
+      "Malfunction": 4,
+      "Other_or_Blank": 43,
+      "cfs_pct": 28.71,
+      "cfs_ci95": [
+        23.0,
+        35.18
+      ],
+      "severe_harm_share_pct": 97.59,
+      "severe_harm_ci95": [
+        93.97,
+        99.06
+      ],
+      "malfunction_share_pct": 1.91,
+      "malfunction_ci95": [
+        0.75,
+        4.82
+      ],
+      "injury_to_malfunction_ratio": 25.5,
+      "harm_to_malfunction_ratio": 40.5,
+      "ratio_undefined_zero_malfunction": false,
+      "collider_death_within_harm_pct": 37.04,
+      "collider_death_ci95": [
+        29.98,
+        44.69
+      ],
+      "liver_narrative_pct": 96.7,
+      "hcc_explicit_n": 135,
+      "hcc_explicit_pct": 64.6,
+      "literature_n": 59,
+      "literature_pct": 28.2,
+      "mfr_report_pct": 99.0
+    },
+    "DC_LC_Bead_ProductCodes": {
+      "KRD": 71,
+      "HCG": 137,
+      "KHC": 1
+    }
+  },
+  "sensitivity_tracks": {
+    "primary_4platform": {
+      "NAW": {
+        "n": 587,
+        "Death": 142,
+        "Injury": 368,
+        "Malfunction": 31,
+        "Other_or_Blank": 46,
+        "cfs_pct": 24.19,
+        "cfs_ci95": [
+          20.9,
+          27.82
+        ],
+        "severe_harm_share_pct": 94.27,
+        "severe_harm_ci95": [
+          91.98,
+          95.93
+        ],
+        "malfunction_share_pct": 5.28,
+        "malfunction_ci95": [
+          3.75,
+          7.4
+        ],
+        "injury_to_malfunction_ratio": 11.87,
+        "harm_to_malfunction_ratio": 16.45,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 27.84,
+        "collider_death_ci95": [
+          24.13,
+          31.89
+        ],
+        "liver_narrative_pct": 86.4,
+        "hcc_explicit_n": 185,
+        "hcc_explicit_pct": 31.5,
+        "literature_n": 90,
+        "literature_pct": 15.3,
+        "mfr_report_pct": 96.9
+      },
+      "KRD": {
+        "n": 526,
+        "Death": 44,
+        "Injury": 301,
+        "Malfunction": 176,
+        "Other_or_Blank": 5,
+        "cfs_pct": 8.37,
+        "cfs_ci95": [
+          6.29,
+          11.04
+        ],
+        "severe_harm_share_pct": 66.22,
+        "severe_harm_ci95": [
+          62.05,
+          70.15
+        ],
+        "malfunction_share_pct": 33.46,
+        "malfunction_ci95": [
+          29.56,
+          37.6
+        ],
+        "injury_to_malfunction_ratio": 1.71,
+        "harm_to_malfunction_ratio": 1.96,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.75,
+        "collider_death_ci95": [
+          9.64,
+          16.69
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 87,
+        "hcc_explicit_pct": 16.5,
+        "literature_n": 94,
+        "literature_pct": 17.9,
+        "mfr_report_pct": 95.8
+      },
+      "NEY": {
+        "n": 724,
+        "Death": 29,
+        "Injury": 340,
+        "Malfunction": 354,
+        "Other_or_Blank": 1,
+        "cfs_pct": 4.01,
+        "cfs_ci95": [
+          2.8,
+          5.69
+        ],
+        "severe_harm_share_pct": 51.04,
+        "severe_harm_ci95": [
+          47.4,
+          54.67
+        ],
+        "malfunction_share_pct": 48.9,
+        "malfunction_ci95": [
+          45.27,
+          52.53
+        ],
+        "injury_to_malfunction_ratio": 0.96,
+        "harm_to_malfunction_ratio": 1.04,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 7.86,
+        "collider_death_ci95": [
+          5.53,
+          11.06
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 77,
+        "hcc_explicit_pct": 10.6,
+        "literature_n": 124,
+        "literature_pct": 17.1,
+        "mfr_report_pct": 94.9
+      },
+      "GEI": {
+        "n": 1058,
+        "Death": 39,
+        "Injury": 416,
+        "Malfunction": 582,
+        "Other_or_Blank": 21,
+        "cfs_pct": 3.69,
+        "cfs_ci95": [
+          2.71,
+          5.0
+        ],
+        "severe_harm_share_pct": 43.88,
+        "severe_harm_ci95": [
+          40.88,
+          46.91
+        ],
+        "malfunction_share_pct": 55.01,
+        "malfunction_ci95": [
+          52.0,
+          57.98
+        ],
+        "injury_to_malfunction_ratio": 0.71,
+        "harm_to_malfunction_ratio": 0.78,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 8.57,
+        "collider_death_ci95": [
+          6.33,
+          11.5
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 137,
+        "hcc_explicit_pct": 12.9,
+        "literature_n": 122,
+        "literature_pct": 11.5,
+        "mfr_report_pct": 98.0
+      }
+    },
+    "nonliver_excluded": {
+      "NAW": {
+        "n": 585,
+        "Death": 141,
+        "Injury": 367,
+        "Malfunction": 31,
+        "Other_or_Blank": 46,
+        "cfs_pct": 24.1,
+        "cfs_ci95": [
+          20.81,
+          27.73
+        ],
+        "severe_harm_share_pct": 94.25,
+        "severe_harm_ci95": [
+          91.95,
+          95.92
+        ],
+        "malfunction_share_pct": 5.3,
+        "malfunction_ci95": [
+          3.76,
+          7.42
+        ],
+        "injury_to_malfunction_ratio": 11.84,
+        "harm_to_malfunction_ratio": 16.39,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 27.76,
+        "collider_death_ci95": [
+          24.04,
+          31.81
+        ],
+        "liver_narrative_pct": 86.7,
+        "hcc_explicit_n": 185,
+        "hcc_explicit_pct": 31.6,
+        "literature_n": 90,
+        "literature_pct": 15.4,
+        "mfr_report_pct": 96.9
+      },
+      "KRD": {
+        "n": 526,
+        "Death": 44,
+        "Injury": 301,
+        "Malfunction": 176,
+        "Other_or_Blank": 5,
+        "cfs_pct": 8.37,
+        "cfs_ci95": [
+          6.29,
+          11.04
+        ],
+        "severe_harm_share_pct": 66.22,
+        "severe_harm_ci95": [
+          62.05,
+          70.15
+        ],
+        "malfunction_share_pct": 33.46,
+        "malfunction_ci95": [
+          29.56,
+          37.6
+        ],
+        "injury_to_malfunction_ratio": 1.71,
+        "harm_to_malfunction_ratio": 1.96,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.75,
+        "collider_death_ci95": [
+          9.64,
+          16.69
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 87,
+        "hcc_explicit_pct": 16.5,
+        "literature_n": 94,
+        "literature_pct": 17.9,
+        "mfr_report_pct": 95.8
+      },
+      "NEY": {
+        "n": 724,
+        "Death": 29,
+        "Injury": 340,
+        "Malfunction": 354,
+        "Other_or_Blank": 1,
+        "cfs_pct": 4.01,
+        "cfs_ci95": [
+          2.8,
+          5.69
+        ],
+        "severe_harm_share_pct": 51.04,
+        "severe_harm_ci95": [
+          47.4,
+          54.67
+        ],
+        "malfunction_share_pct": 48.9,
+        "malfunction_ci95": [
+          45.27,
+          52.53
+        ],
+        "injury_to_malfunction_ratio": 0.96,
+        "harm_to_malfunction_ratio": 1.04,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 7.86,
+        "collider_death_ci95": [
+          5.53,
+          11.06
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 77,
+        "hcc_explicit_pct": 10.6,
+        "literature_n": 124,
+        "literature_pct": 17.1,
+        "mfr_report_pct": 94.9
+      },
+      "GEI": {
+        "n": 1058,
+        "Death": 39,
+        "Injury": 416,
+        "Malfunction": 582,
+        "Other_or_Blank": 21,
+        "cfs_pct": 3.69,
+        "cfs_ci95": [
+          2.71,
+          5.0
+        ],
+        "severe_harm_share_pct": 43.88,
+        "severe_harm_ci95": [
+          40.88,
+          46.91
+        ],
+        "malfunction_share_pct": 55.01,
+        "malfunction_ci95": [
+          52.0,
+          57.98
+        ],
+        "injury_to_malfunction_ratio": 0.71,
+        "harm_to_malfunction_ratio": 0.78,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 8.57,
+        "collider_death_ci95": [
+          6.33,
+          11.5
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 137,
+        "hcc_explicit_pct": 12.9,
+        "literature_n": 122,
+        "literature_pct": 11.5,
+        "mfr_report_pct": 98.0
+      }
+    },
+    "symmetric_narrative_present": {
+      "NAW": {
+        "n": 507,
+        "Death": 127,
+        "Injury": 330,
+        "Malfunction": 11,
+        "Other_or_Blank": 39,
+        "cfs_pct": 25.05,
+        "cfs_ci95": [
+          21.47,
+          29.0
+        ],
+        "severe_harm_share_pct": 97.65,
+        "severe_harm_ci95": [
+          95.84,
+          98.68
+        ],
+        "malfunction_share_pct": 2.17,
+        "malfunction_ci95": [
+          1.22,
+          3.84
+        ],
+        "injury_to_malfunction_ratio": 30.0,
+        "harm_to_malfunction_ratio": 41.55,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 27.79,
+        "collider_death_ci95": [
+          23.88,
+          32.07
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 185,
+        "hcc_explicit_pct": 36.5,
+        "literature_n": 90,
+        "literature_pct": 17.8,
+        "mfr_report_pct": 97.6
+      },
+      "KRD": {
+        "n": 526,
+        "Death": 44,
+        "Injury": 301,
+        "Malfunction": 176,
+        "Other_or_Blank": 5,
+        "cfs_pct": 8.37,
+        "cfs_ci95": [
+          6.29,
+          11.04
+        ],
+        "severe_harm_share_pct": 66.22,
+        "severe_harm_ci95": [
+          62.05,
+          70.15
+        ],
+        "malfunction_share_pct": 33.46,
+        "malfunction_ci95": [
+          29.56,
+          37.6
+        ],
+        "injury_to_malfunction_ratio": 1.71,
+        "harm_to_malfunction_ratio": 1.96,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.75,
+        "collider_death_ci95": [
+          9.64,
+          16.69
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 87,
+        "hcc_explicit_pct": 16.5,
+        "literature_n": 94,
+        "literature_pct": 17.9,
+        "mfr_report_pct": 95.8
+      },
+      "NEY": {
+        "n": 724,
+        "Death": 29,
+        "Injury": 340,
+        "Malfunction": 354,
+        "Other_or_Blank": 1,
+        "cfs_pct": 4.01,
+        "cfs_ci95": [
+          2.8,
+          5.69
+        ],
+        "severe_harm_share_pct": 51.04,
+        "severe_harm_ci95": [
+          47.4,
+          54.67
+        ],
+        "malfunction_share_pct": 48.9,
+        "malfunction_ci95": [
+          45.27,
+          52.53
+        ],
+        "injury_to_malfunction_ratio": 0.96,
+        "harm_to_malfunction_ratio": 1.04,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 7.86,
+        "collider_death_ci95": [
+          5.53,
+          11.06
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 77,
+        "hcc_explicit_pct": 10.6,
+        "literature_n": 124,
+        "literature_pct": 17.1,
+        "mfr_report_pct": 94.9
+      },
+      "GEI": {
+        "n": 1058,
+        "Death": 39,
+        "Injury": 416,
+        "Malfunction": 582,
+        "Other_or_Blank": 21,
+        "cfs_pct": 3.69,
+        "cfs_ci95": [
+          2.71,
+          5.0
+        ],
+        "severe_harm_share_pct": 43.88,
+        "severe_harm_ci95": [
+          40.88,
+          46.91
+        ],
+        "malfunction_share_pct": 55.01,
+        "malfunction_ci95": [
+          52.0,
+          57.98
+        ],
+        "injury_to_malfunction_ratio": 0.71,
+        "harm_to_malfunction_ratio": 0.78,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 8.57,
+        "collider_death_ci95": [
+          6.33,
+          11.5
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 137,
+        "hcc_explicit_pct": 12.9,
+        "literature_n": 122,
+        "literature_pct": 11.5,
+        "mfr_report_pct": 98.0
+      }
+    },
+    "hcc_explicit": {
+      "NAW": {
+        "n": 185,
+        "Death": 73,
+        "Injury": 85,
+        "Malfunction": 2,
+        "Other_or_Blank": 25,
+        "cfs_pct": 39.46,
+        "cfs_ci95": [
+          32.7,
+          46.65
+        ],
+        "severe_harm_share_pct": 98.75,
+        "severe_harm_ci95": [
+          95.56,
+          99.66
+        ],
+        "malfunction_share_pct": 1.08,
+        "malfunction_ci95": [
+          0.3,
+          3.86
+        ],
+        "injury_to_malfunction_ratio": 42.5,
+        "harm_to_malfunction_ratio": 79.0,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 46.2,
+        "collider_death_ci95": [
+          38.61,
+          53.97
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 185,
+        "hcc_explicit_pct": 100.0,
+        "literature_n": 61,
+        "literature_pct": 33.0,
+        "mfr_report_pct": 96.8
+      },
+      "KRD": {
+        "n": 87,
+        "Death": 18,
+        "Injury": 63,
+        "Malfunction": 5,
+        "Other_or_Blank": 1,
+        "cfs_pct": 20.69,
+        "cfs_ci95": [
+          13.51,
+          30.35
+        ],
+        "severe_harm_share_pct": 94.19,
+        "severe_harm_ci95": [
+          87.1,
+          97.49
+        ],
+        "malfunction_share_pct": 5.75,
+        "malfunction_ci95": [
+          2.48,
+          12.76
+        ],
+        "injury_to_malfunction_ratio": 12.6,
+        "harm_to_malfunction_ratio": 16.2,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 22.22,
+        "collider_death_ci95": [
+          14.54,
+          32.42
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 87,
+        "hcc_explicit_pct": 100.0,
+        "literature_n": 37,
+        "literature_pct": 42.5,
+        "mfr_report_pct": 97.7
+      },
+      "NEY": {
+        "n": 77,
+        "Death": 5,
+        "Injury": 51,
+        "Malfunction": 21,
+        "Other_or_Blank": 0,
+        "cfs_pct": 6.49,
+        "cfs_ci95": [
+          2.81,
+          14.32
+        ],
+        "severe_harm_share_pct": 72.73,
+        "severe_harm_ci95": [
+          61.88,
+          81.42
+        ],
+        "malfunction_share_pct": 27.27,
+        "malfunction_ci95": [
+          18.58,
+          38.12
+        ],
+        "injury_to_malfunction_ratio": 2.43,
+        "harm_to_malfunction_ratio": 2.67,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 8.93,
+        "collider_death_ci95": [
+          3.87,
+          19.26
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 77,
+        "hcc_explicit_pct": 100.0,
+        "literature_n": 55,
+        "literature_pct": 71.4,
+        "mfr_report_pct": 98.7
+      },
+      "GEI": {
+        "n": 137,
+        "Death": 13,
+        "Injury": 81,
+        "Malfunction": 41,
+        "Other_or_Blank": 2,
+        "cfs_pct": 9.49,
+        "cfs_ci95": [
+          5.63,
+          15.56
+        ],
+        "severe_harm_share_pct": 69.63,
+        "severe_harm_ci95": [
+          61.42,
+          76.75
+        ],
+        "malfunction_share_pct": 29.93,
+        "malfunction_ci95": [
+          22.89,
+          38.06
+        ],
+        "injury_to_malfunction_ratio": 1.98,
+        "harm_to_malfunction_ratio": 2.29,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 13.83,
+        "collider_death_ci95": [
+          8.26,
+          22.24
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 137,
+        "hcc_explicit_pct": 100.0,
+        "literature_n": 80,
+        "literature_pct": 58.4,
+        "mfr_report_pct": 97.1
+      }
+    },
+    "mcrc_and_other_liver_tumors": {
+      "NAW": {
+        "n": 82,
+        "Death": 22,
+        "Injury": 50,
+        "Malfunction": 1,
+        "Other_or_Blank": 9,
+        "cfs_pct": 26.83,
+        "cfs_ci95": [
+          18.44,
+          37.3
+        ],
+        "severe_harm_share_pct": 98.63,
+        "severe_harm_ci95": [
+          92.64,
+          99.76
+        ],
+        "malfunction_share_pct": 1.22,
+        "malfunction_ci95": [
+          0.22,
+          6.59
+        ],
+        "injury_to_malfunction_ratio": 50.0,
+        "harm_to_malfunction_ratio": 72.0,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 30.56,
+        "collider_death_ci95": [
+          21.13,
+          41.95
+        ],
+        "liver_narrative_pct": 96.3,
+        "hcc_explicit_n": 0,
+        "hcc_explicit_pct": 0.0,
+        "literature_n": 16,
+        "literature_pct": 19.5,
+        "mfr_report_pct": 98.8
+      },
+      "KRD": {
+        "n": 14,
+        "Death": 2,
+        "Injury": 11,
+        "Malfunction": 1,
+        "Other_or_Blank": 0,
+        "cfs_pct": 14.29,
+        "cfs_ci95": [
+          4.01,
+          39.94
+        ],
+        "severe_harm_share_pct": 92.86,
+        "severe_harm_ci95": [
+          68.53,
+          98.73
+        ],
+        "malfunction_share_pct": 7.14,
+        "malfunction_ci95": [
+          1.27,
+          31.47
+        ],
+        "injury_to_malfunction_ratio": 11.0,
+        "harm_to_malfunction_ratio": 13.0,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 15.38,
+        "collider_death_ci95": [
+          4.33,
+          42.23
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 0,
+        "hcc_explicit_pct": 0.0,
+        "literature_n": 8,
+        "literature_pct": 57.1,
+        "mfr_report_pct": 92.9
+      },
+      "NEY": {
+        "n": 51,
+        "Death": 8,
+        "Injury": 30,
+        "Malfunction": 13,
+        "Other_or_Blank": 0,
+        "cfs_pct": 15.69,
+        "cfs_ci95": [
+          8.17,
+          28.01
+        ],
+        "severe_harm_share_pct": 74.51,
+        "severe_harm_ci95": [
+          61.13,
+          84.45
+        ],
+        "malfunction_share_pct": 25.49,
+        "malfunction_ci95": [
+          15.55,
+          38.87
+        ],
+        "injury_to_malfunction_ratio": 2.31,
+        "harm_to_malfunction_ratio": 2.92,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 21.05,
+        "collider_death_ci95": [
+          11.07,
+          36.35
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 0,
+        "hcc_explicit_pct": 0.0,
+        "literature_n": 35,
+        "literature_pct": 68.6,
+        "mfr_report_pct": 98.0
+      },
+      "GEI": {
+        "n": 29,
+        "Death": 3,
+        "Injury": 19,
+        "Malfunction": 6,
+        "Other_or_Blank": 1,
+        "cfs_pct": 10.34,
+        "cfs_ci95": [
+          3.58,
+          26.39
+        ],
+        "severe_harm_share_pct": 78.57,
+        "severe_harm_ci95": [
+          60.46,
+          89.79
+        ],
+        "malfunction_share_pct": 20.69,
+        "malfunction_ci95": [
+          9.85,
+          38.39
+        ],
+        "injury_to_malfunction_ratio": 3.17,
+        "harm_to_malfunction_ratio": 3.67,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 13.64,
+        "collider_death_ci95": [
+          4.75,
+          33.33
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 0,
+        "hcc_explicit_pct": 0.0,
+        "literature_n": 13,
+        "literature_pct": 44.8,
+        "mfr_report_pct": 93.1
+      }
+    },
+    "spontaneous_clinical_only": {
+      "NAW": {
+        "n": 497,
+        "Death": 108,
+        "Injury": 327,
+        "Malfunction": 31,
+        "Other_or_Blank": 31,
+        "cfs_pct": 21.73,
+        "cfs_ci95": [
+          18.33,
+          25.57
+        ],
+        "severe_harm_share_pct": 93.35,
+        "severe_harm_ci95": [
+          90.71,
+          95.27
+        ],
+        "malfunction_share_pct": 6.24,
+        "malfunction_ci95": [
+          4.43,
+          8.72
+        ],
+        "injury_to_malfunction_ratio": 10.55,
+        "harm_to_malfunction_ratio": 14.03,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 24.83,
+        "collider_death_ci95": [
+          21.0,
+          29.1
+        ],
+        "liver_narrative_pct": 83.9,
+        "hcc_explicit_n": 124,
+        "hcc_explicit_pct": 24.9,
+        "literature_n": 0,
+        "literature_pct": 0.0,
+        "mfr_report_pct": 96.4
+      },
+      "KRD": {
+        "n": 432,
+        "Death": 33,
+        "Injury": 226,
+        "Malfunction": 168,
+        "Other_or_Blank": 5,
+        "cfs_pct": 7.64,
+        "cfs_ci95": [
+          5.49,
+          10.53
+        ],
+        "severe_harm_share_pct": 60.66,
+        "severe_harm_ci95": [
+          55.95,
+          65.17
+        ],
+        "malfunction_share_pct": 38.89,
+        "malfunction_ci95": [
+          34.41,
+          43.56
+        ],
+        "injury_to_malfunction_ratio": 1.35,
+        "harm_to_malfunction_ratio": 1.54,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.74,
+        "collider_death_ci95": [
+          9.22,
+          17.35
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 50,
+        "hcc_explicit_pct": 11.6,
+        "literature_n": 0,
+        "literature_pct": 0.0,
+        "mfr_report_pct": 94.9
+      },
+      "NEY": {
+        "n": 600,
+        "Death": 16,
+        "Injury": 246,
+        "Malfunction": 337,
+        "Other_or_Blank": 1,
+        "cfs_pct": 2.67,
+        "cfs_ci95": [
+          1.65,
+          4.29
+        ],
+        "severe_harm_share_pct": 43.74,
+        "severe_harm_ci95": [
+          39.82,
+          47.74
+        ],
+        "malfunction_share_pct": 56.17,
+        "malfunction_ci95": [
+          52.17,
+          60.09
+        ],
+        "injury_to_malfunction_ratio": 0.73,
+        "harm_to_malfunction_ratio": 0.78,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 6.11,
+        "collider_death_ci95": [
+          3.79,
+          9.69
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 22,
+        "hcc_explicit_pct": 3.7,
+        "literature_n": 0,
+        "literature_pct": 0.0,
+        "mfr_report_pct": 94.0
+      },
+      "GEI": {
+        "n": 936,
+        "Death": 28,
+        "Injury": 327,
+        "Malfunction": 560,
+        "Other_or_Blank": 21,
+        "cfs_pct": 2.99,
+        "cfs_ci95": [
+          2.08,
+          4.29
+        ],
+        "severe_harm_share_pct": 38.8,
+        "severe_harm_ci95": [
+          35.69,
+          42.0
+        ],
+        "malfunction_share_pct": 59.83,
+        "malfunction_ci95": [
+          56.65,
+          62.92
+        ],
+        "injury_to_malfunction_ratio": 0.58,
+        "harm_to_malfunction_ratio": 0.63,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 7.89,
+        "collider_death_ci95": [
+          5.51,
+          11.16
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 57,
+        "hcc_explicit_pct": 6.1,
+        "literature_n": 0,
+        "literature_pct": 0.0,
+        "mfr_report_pct": 97.9
+      }
+    },
+    "literature_surveillance_only": {
+      "NAW": {
+        "n": 90,
+        "Death": 34,
+        "Injury": 41,
+        "Malfunction": 0,
+        "Other_or_Blank": 15,
+        "cfs_pct": 37.78,
+        "cfs_ci95": [
+          28.46,
+          48.1
+        ],
+        "severe_harm_share_pct": 100.0,
+        "severe_harm_ci95": [
+          95.13,
+          100.0
+        ],
+        "malfunction_share_pct": 0.0,
+        "malfunction_ci95": [
+          0.0,
+          4.09
+        ],
+        "injury_to_malfunction_ratio": null,
+        "harm_to_malfunction_ratio": null,
+        "ratio_undefined_zero_malfunction": true,
+        "collider_death_within_harm_pct": 45.33,
+        "collider_death_ci95": [
+          34.57,
+          56.55
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 61,
+        "hcc_explicit_pct": 67.8,
+        "literature_n": 90,
+        "literature_pct": 100.0,
+        "mfr_report_pct": 100.0
+      },
+      "KRD": {
+        "n": 94,
+        "Death": 11,
+        "Injury": 75,
+        "Malfunction": 8,
+        "Other_or_Blank": 0,
+        "cfs_pct": 11.7,
+        "cfs_ci95": [
+          6.66,
+          19.75
+        ],
+        "severe_harm_share_pct": 91.49,
+        "severe_harm_ci95": [
+          84.1,
+          95.62
+        ],
+        "malfunction_share_pct": 8.51,
+        "malfunction_ci95": [
+          4.38,
+          15.9
+        ],
+        "injury_to_malfunction_ratio": 9.38,
+        "harm_to_malfunction_ratio": 10.75,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.79,
+        "collider_death_ci95": [
+          7.29,
+          21.47
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 37,
+        "hcc_explicit_pct": 39.4,
+        "literature_n": 94,
+        "literature_pct": 100.0,
+        "mfr_report_pct": 100.0
+      },
+      "NEY": {
+        "n": 124,
+        "Death": 13,
+        "Injury": 94,
+        "Malfunction": 17,
+        "Other_or_Blank": 0,
+        "cfs_pct": 10.48,
+        "cfs_ci95": [
+          6.23,
+          17.11
+        ],
+        "severe_harm_share_pct": 86.29,
+        "severe_harm_ci95": [
+          79.14,
+          91.26
+        ],
+        "malfunction_share_pct": 13.71,
+        "malfunction_ci95": [
+          8.74,
+          20.86
+        ],
+        "injury_to_malfunction_ratio": 5.53,
+        "harm_to_malfunction_ratio": 6.29,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 12.15,
+        "collider_death_ci95": [
+          7.24,
+          19.68
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 55,
+        "hcc_explicit_pct": 44.4,
+        "literature_n": 124,
+        "literature_pct": 100.0,
+        "mfr_report_pct": 99.2
+      },
+      "GEI": {
+        "n": 122,
+        "Death": 11,
+        "Injury": 89,
+        "Malfunction": 22,
+        "Other_or_Blank": 0,
+        "cfs_pct": 9.02,
+        "cfs_ci95": [
+          5.11,
+          15.43
+        ],
+        "severe_harm_share_pct": 81.97,
+        "severe_harm_ci95": [
+          74.2,
+          87.78
+        ],
+        "malfunction_share_pct": 18.03,
+        "malfunction_ci95": [
+          12.22,
+          25.8
+        ],
+        "injury_to_malfunction_ratio": 4.05,
+        "harm_to_malfunction_ratio": 4.55,
+        "ratio_undefined_zero_malfunction": false,
+        "collider_death_within_harm_pct": 11.0,
+        "collider_death_ci95": [
+          6.25,
+          18.63
+        ],
+        "liver_narrative_pct": 100.0,
+        "hcc_explicit_n": 80,
+        "hcc_explicit_pct": 65.6,
+        "literature_n": 122,
+        "literature_pct": 100.0,
+        "mfr_report_pct": 99.2
+      }
+    }
+  },
+  "annual_trends_2006_2026": {
+    "2006": {
+      "total": 23,
+      "Death": 2,
+      "Injury": 16,
+      "Malfunction": 5,
+      "NAW_n": 0,
+      "NAW_death": 0,
+      "NAW_malf": 0,
+      "KRD_n": 0,
+      "KRD_death": 0,
+      "KRD_malf": 0,
+      "NEY_n": 0,
+      "NEY_death": 0,
+      "NEY_malf": 0,
+      "GEI_n": 23,
+      "GEI_death": 2,
+      "GEI_malf": 5
+    },
+    "2007": {
+      "total": 78,
+      "Death": 4,
+      "Injury": 18,
+      "Malfunction": 52,
+      "NAW_n": 0,
+      "NAW_death": 0,
+      "NAW_malf": 0,
+      "KRD_n": 1,
+      "KRD_death": 0,
+      "KRD_malf": 1,
+      "NEY_n": 0,
+      "NEY_death": 0,
+      "NEY_malf": 0,
+      "GEI_n": 77,
+      "GEI_death": 4,
+      "GEI_malf": 51
+    },
+    "2008": {
+      "total": 32,
+      "Death": 2,
+      "Injury": 16,
+      "Malfunction": 12,
+      "NAW_n": 0,
+      "NAW_death": 0,
+      "NAW_malf": 0,
+      "KRD_n": 3,
+      "KRD_death": 1,
+      "KRD_malf": 0,
+      "NEY_n": 2,
+      "NEY_death": 0,
+      "NEY_malf": 1,
+      "GEI_n": 27,
+      "GEI_death": 1,
+      "GEI_malf": 11
+    },
+    "2009": {
+      "total": 64,
+      "Death": 4,
+      "Injury": 36,
+      "Malfunction": 24,
+      "NAW_n": 0,
+      "NAW_death": 0,
+      "NAW_malf": 0,
+      "KRD_n": 8,
+      "KRD_death": 3,
+      "KRD_malf": 1,
+      "NEY_n": 3,
+      "NEY_death": 0,
+      "NEY_malf": 0,
+      "GEI_n": 53,
+      "GEI_death": 1,
+      "GEI_malf": 23
+    },
+    "2010": {
+      "total": 142,
+      "Death": 4,
+      "Injury": 50,
+      "Malfunction": 85,
+      "NAW_n": 1,
+      "NAW_death": 0,
+      "NAW_malf": 1,
+      "KRD_n": 6,
+      "KRD_death": 1,
+      "KRD_malf": 0,
+      "NEY_n": 5,
+      "NEY_death": 0,
+      "NEY_malf": 4,
+      "GEI_n": 130,
+      "GEI_death": 3,
+      "GEI_malf": 80
+    },
+    "2011": {
+      "total": 123,
+      "Death": 7,
+      "Injury": 24,
+      "Malfunction": 87,
+      "NAW_n": 5,
+      "NAW_death": 4,
+      "NAW_malf": 0,
+      "KRD_n": 9,
+      "KRD_death": 0,
+      "KRD_malf": 2,
+      "NEY_n": 14,
+      "NEY_death": 0,
+      "NEY_malf": 13,
+      "GEI_n": 95,
+      "GEI_death": 3,
+      "GEI_malf": 72
+    },
+    "2012": {
+      "total": 117,
+      "Death": 17,
+      "Injury": 38,
+      "Malfunction": 55,
+      "NAW_n": 17,
+      "NAW_death": 7,
+      "NAW_malf": 0,
+      "KRD_n": 15,
+      "KRD_death": 10,
+      "KRD_malf": 2,
+      "NEY_n": 1,
+      "NEY_death": 0,
+      "NEY_malf": 1,
+      "GEI_n": 84,
+      "GEI_death": 0,
+      "GEI_malf": 52
+    },
+    "2013": {
+      "total": 106,
+      "Death": 6,
+      "Injury": 53,
+      "Malfunction": 47,
+      "NAW_n": 10,
+      "NAW_death": 2,
+      "NAW_malf": 0,
+      "KRD_n": 16,
+      "KRD_death": 2,
+      "KRD_malf": 3,
+      "NEY_n": 10,
+      "NEY_death": 1,
+      "NEY_malf": 5,
+      "GEI_n": 70,
+      "GEI_death": 1,
+      "GEI_malf": 39
+    },
+    "2014": {
+      "total": 76,
+      "Death": 5,
+      "Injury": 25,
+      "Malfunction": 40,
+      "NAW_n": 11,
+      "NAW_death": 3,
+      "NAW_malf": 0,
+      "KRD_n": 14,
+      "KRD_death": 2,
+      "KRD_malf": 3,
+      "NEY_n": 13,
+      "NEY_death": 0,
+      "NEY_malf": 6,
+      "GEI_n": 38,
+      "GEI_death": 0,
+      "GEI_malf": 31
+    },
+    "2015": {
+      "total": 128,
+      "Death": 11,
+      "Injury": 46,
+      "Malfunction": 51,
+      "NAW_n": 35,
+      "NAW_death": 10,
+      "NAW_malf": 1,
+      "KRD_n": 15,
+      "KRD_death": 0,
+      "KRD_malf": 7,
+      "NEY_n": 39,
+      "NEY_death": 1,
+      "NEY_malf": 18,
+      "GEI_n": 39,
+      "GEI_death": 0,
+      "GEI_malf": 25
+    },
+    "2016": {
+      "total": 161,
+      "Death": 17,
+      "Injury": 48,
+      "Malfunction": 79,
+      "NAW_n": 39,
+      "NAW_death": 15,
+      "NAW_malf": 0,
+      "KRD_n": 30,
+      "KRD_death": 0,
+      "KRD_malf": 4,
+      "NEY_n": 72,
+      "NEY_death": 2,
+      "NEY_malf": 62,
+      "GEI_n": 20,
+      "GEI_death": 0,
+      "GEI_malf": 13
+    },
+    "2017": {
+      "total": 134,
+      "Death": 27,
+      "Injury": 60,
+      "Malfunction": 46,
+      "NAW_n": 37,
+      "NAW_death": 22,
+      "NAW_malf": 0,
+      "KRD_n": 27,
+      "KRD_death": 2,
+      "KRD_malf": 6,
+      "NEY_n": 37,
+      "NEY_death": 2,
+      "NEY_malf": 19,
+      "GEI_n": 33,
+      "GEI_death": 1,
+      "GEI_malf": 21
+    },
+    "2018": {
+      "total": 166,
+      "Death": 23,
+      "Injury": 104,
+      "Malfunction": 39,
+      "NAW_n": 48,
+      "NAW_death": 16,
+      "NAW_malf": 1,
+      "KRD_n": 43,
+      "KRD_death": 5,
+      "KRD_malf": 8,
+      "NEY_n": 41,
+      "NEY_death": 2,
+      "NEY_malf": 6,
+      "GEI_n": 34,
+      "GEI_death": 0,
+      "GEI_malf": 24
+    },
+    "2019": {
+      "total": 188,
+      "Death": 27,
+      "Injury": 111,
+      "Malfunction": 50,
+      "NAW_n": 60,
+      "NAW_death": 16,
+      "NAW_malf": 0,
+      "KRD_n": 36,
+      "KRD_death": 6,
+      "KRD_malf": 16,
+      "NEY_n": 50,
+      "NEY_death": 2,
+      "NEY_malf": 8,
+      "GEI_n": 42,
+      "GEI_death": 3,
+      "GEI_malf": 26
+    },
+    "2020": {
+      "total": 172,
+      "Death": 17,
+      "Injury": 91,
+      "Malfunction": 64,
+      "NAW_n": 28,
+      "NAW_death": 10,
+      "NAW_malf": 2,
+      "KRD_n": 39,
+      "KRD_death": 3,
+      "KRD_malf": 18,
+      "NEY_n": 57,
+      "NEY_death": 2,
+      "NEY_malf": 19,
+      "GEI_n": 48,
+      "GEI_death": 2,
+      "GEI_malf": 25
+    },
+    "2021": {
+      "total": 245,
+      "Death": 32,
+      "Injury": 152,
+      "Malfunction": 61,
+      "NAW_n": 76,
+      "NAW_death": 21,
+      "NAW_malf": 3,
+      "KRD_n": 54,
+      "KRD_death": 1,
+      "KRD_malf": 21,
+      "NEY_n": 85,
+      "NEY_death": 6,
+      "NEY_malf": 28,
+      "GEI_n": 30,
+      "GEI_death": 4,
+      "GEI_malf": 9
+    },
+    "2022": {
+      "total": 168,
+      "Death": 10,
+      "Injury": 99,
+      "Malfunction": 59,
+      "NAW_n": 23,
+      "NAW_death": 2,
+      "NAW_malf": 2,
+      "KRD_n": 32,
+      "KRD_death": 0,
+      "KRD_malf": 10,
+      "NEY_n": 73,
+      "NEY_death": 3,
+      "NEY_malf": 31,
+      "GEI_n": 40,
+      "GEI_death": 5,
+      "GEI_malf": 16
+    },
+    "2023": {
+      "total": 141,
+      "Death": 6,
+      "Injury": 92,
+      "Malfunction": 43,
+      "NAW_n": 37,
+      "NAW_death": 4,
+      "NAW_malf": 2,
+      "KRD_n": 25,
+      "KRD_death": 1,
+      "KRD_malf": 8,
+      "NEY_n": 40,
+      "NEY_death": 0,
+      "NEY_malf": 19,
+      "GEI_n": 39,
+      "GEI_death": 1,
+      "GEI_malf": 14
+    },
+    "2024": {
+      "total": 196,
+      "Death": 9,
+      "Injury": 112,
+      "Malfunction": 75,
+      "NAW_n": 53,
+      "NAW_death": 7,
+      "NAW_malf": 5,
+      "KRD_n": 42,
+      "KRD_death": 1,
+      "KRD_malf": 15,
+      "NEY_n": 75,
+      "NEY_death": 1,
+      "NEY_malf": 47,
+      "GEI_n": 26,
+      "GEI_death": 0,
+      "GEI_malf": 8
+    },
+    "2025": {
+      "total": 233,
+      "Death": 11,
+      "Injury": 144,
+      "Malfunction": 78,
+      "NAW_n": 77,
+      "NAW_death": 1,
+      "NAW_malf": 4,
+      "KRD_n": 59,
+      "KRD_death": 4,
+      "KRD_malf": 21,
+      "NEY_n": 57,
+      "NEY_death": 6,
+      "NEY_malf": 35,
+      "GEI_n": 40,
+      "GEI_death": 0,
+      "GEI_malf": 18
+    },
+    "2026": {
+      "total": 149,
+      "Death": 5,
+      "Injury": 59,
+      "Malfunction": 84,
+      "NAW_n": 27,
+      "NAW_death": 2,
+      "NAW_malf": 9,
+      "KRD_n": 50,
+      "KRD_death": 2,
+      "KRD_malf": 30,
+      "NEY_n": 50,
+      "NEY_death": 1,
+      "NEY_malf": 32,
+      "GEI_n": 22,
+      "GEI_death": 0,
+      "GEI_malf": 13
+    }
+  },
+  "multivariable_models": {
+    "cfs_death_vs_all_primary": {
+      "label": "Primary CFS (Death vs Non-Death), Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 2895,
+      "events": 254,
+      "prevalence_pct": 8.77,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.33,
+          "ci95_low": 0.81,
+          "ci95_high": 2.19,
+          "p_value": 0.2610773840394819,
+          "cluster_ci95_low": 0.4,
+          "cluster_ci95_high": 4.44,
+          "cluster_p_value": 0.6418465780371063,
+          "e_value_point": 1.99,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.77,
+          "e_value_point_cluster": 1.99,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.73,
+          "ci95_low": 1.73,
+          "ci95_high": 4.29,
+          "p_value": 1.4383083818597797e-05,
+          "cluster_ci95_low": 0.56,
+          "cluster_ci95_high": 13.33,
+          "cluster_p_value": 0.21540067000171348,
+          "e_value_point": 4.9,
+          "e_value_ci": 2.86,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.77,
+          "e_value_point_cluster": 4.9,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 10.53,
+          "ci95_low": 7.17,
+          "ci95_high": 15.45,
+          "p_value": 2.4883179442747612e-33,
+          "cluster_ci95_low": 3.09,
+          "cluster_ci95_high": 35.82,
+          "cluster_p_value": 0.0001646450216443151,
+          "e_value_point": 5.94,
+          "e_value_ci": 4.8,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 24.19,
+          "e_value_point_cluster": 5.94,
+          "e_value_ci_cluster": 2.91
+        },
+        "era_ge2021": {
+          "aOR": 0.37,
+          "ci95_low": 0.27,
+          "ci95_high": 0.51,
+          "p_value": 4.0459819170960146e-10,
+          "cluster_ci95_low": 0.18,
+          "cluster_ci95_high": 0.76,
+          "cluster_p_value": 0.0064869202616035905,
+          "e_value_point": 4.79,
+          "e_value_ci": 3.34,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.77,
+          "e_value_point_cluster": 4.79,
+          "e_value_ci_cluster": 1.96
+        },
+        "is_mfr_report": {
+          "aOR": 0.94,
+          "ci95_low": 0.41,
+          "ci95_high": 2.13,
+          "p_value": 0.882819384525169,
+          "cluster_ci95_low": 0.51,
+          "cluster_ci95_high": 1.73,
+          "cluster_p_value": 0.8429151450060683,
+          "e_value_point": 1.32,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.77,
+          "e_value_point_cluster": 1.32,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 2.92,
+          "ci95_low": 2.09,
+          "ci95_high": 4.08,
+          "p_value": 3.213768373086851e-10,
+          "cluster_ci95_low": 2.06,
+          "cluster_ci95_high": 4.14,
+          "cluster_p_value": 2.0242056322796016e-09,
+          "e_value_point": 5.29,
+          "e_value_ci": 3.6,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.77,
+          "e_value_point_cluster": 5.29,
+          "e_value_ci_cluster": 3.53
+        }
+      }
+    },
+    "severe_harm_vs_malfunction_primary": {
+      "label": "Primary Severe Clinical Harm (Death+Injury vs Malfunction), Ref=GEI",
+      "formula": "is_severe_harm ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 2822,
+      "events": 1679,
+      "prevalence_pct": 59.5,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.43,
+          "ci95_low": 1.16,
+          "ci95_high": 1.76,
+          "p_value": 0.0008734651865909296,
+          "cluster_ci95_low": 0.59,
+          "cluster_ci95_high": 3.47,
+          "cluster_p_value": 0.42997116949061875,
+          "e_value_point": 1.68,
+          "e_value_ci": 1.36,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.5,
+          "e_value_point_cluster": 1.68,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.79,
+          "ci95_low": 2.2,
+          "ci95_high": 3.54,
+          "p_value": 2.6420431709691654e-17,
+          "cluster_ci95_low": 1.73,
+          "cluster_ci95_high": 4.5,
+          "cluster_p_value": 2.5325035160187745e-05,
+          "e_value_point": 2.73,
+          "e_value_ci": 2.33,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 66.22,
+          "e_value_point_cluster": 2.73,
+          "e_value_ci_cluster": 1.96
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 27.46,
+          "ci95_low": 18.43,
+          "ci95_high": 40.93,
+          "p_value": 1.514412882429725e-59,
+          "cluster_ci95_low": 13.42,
+          "cluster_ci95_high": 56.21,
+          "cluster_p_value": 1.244001885842858e-19,
+          "e_value_point": 9.95,
+          "e_value_ci": 8.05,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 94.27,
+          "e_value_point_cluster": 9.95,
+          "e_value_ci_cluster": 6.79
+        },
+        "era_ge2021": {
+          "aOR": 0.69,
+          "ci95_low": 0.56,
+          "ci95_high": 0.84,
+          "p_value": 0.00020349667114878708,
+          "cluster_ci95_low": 0.23,
+          "cluster_ci95_high": 2.08,
+          "cluster_p_value": 0.5062782689701489,
+          "e_value_point": 1.71,
+          "e_value_ci": 1.41,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.5,
+          "e_value_point_cluster": 1.71,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_mfr_report": {
+          "aOR": 2.1,
+          "ci95_low": 1.29,
+          "ci95_high": 3.43,
+          "p_value": 0.0028166383496840888,
+          "cluster_ci95_low": 0.88,
+          "cluster_ci95_high": 5.01,
+          "cluster_p_value": 0.09297926770917558,
+          "e_value_point": 2.26,
+          "e_value_ci": 1.53,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.5,
+          "e_value_point_cluster": 2.26,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 8.69,
+          "ci95_low": 6.22,
+          "ci95_high": 12.16,
+          "p_value": 1.4144099914714629e-36,
+          "cluster_ci95_low": 3.61,
+          "cluster_ci95_high": 20.91,
+          "cluster_p_value": 1.3714749975227944e-06,
+          "e_value_point": 5.35,
+          "e_value_ci": 4.42,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.5,
+          "e_value_point_cluster": 5.35,
+          "e_value_ci_cluster": 3.21
+        }
+      }
+    },
+    "collider_death_within_harm_primary": {
+      "label": "Collider-Controlled Lethality (Death vs Non-Fatal Injury), Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 1679,
+      "events": 254,
+      "prevalence_pct": 15.13,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.08,
+          "ci95_low": 0.65,
+          "ci95_high": 1.79,
+          "p_value": 0.773781261130092,
+          "cluster_ci95_low": 0.4,
+          "cluster_ci95_high": 2.87,
+          "cluster_p_value": 0.881225673023456,
+          "e_value_point": 1.24,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 15.13,
+          "e_value_point_cluster": 1.24,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 1.76,
+          "ci95_low": 1.1,
+          "ci95_high": 2.79,
+          "p_value": 0.017389251963226524,
+          "cluster_ci95_low": 0.43,
+          "cluster_ci95_high": 7.19,
+          "cluster_p_value": 0.4339468809462098,
+          "e_value_point": 1.98,
+          "e_value_ci": 1.28,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 15.13,
+          "e_value_point_cluster": 1.98,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 5.9,
+          "ci95_low": 3.97,
+          "ci95_high": 8.79,
+          "p_value": 2.1881011881182054e-18,
+          "cluster_ci95_low": 1.77,
+          "cluster_ci95_high": 19.64,
+          "cluster_p_value": 0.003791744005733015,
+          "e_value_point": 4.29,
+          "e_value_ci": 3.4,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 27.84,
+          "e_value_point_cluster": 4.29,
+          "e_value_ci_cluster": 2.0
+        },
+        "era_ge2021": {
+          "aOR": 0.31,
+          "ci95_low": 0.23,
+          "ci95_high": 0.43,
+          "p_value": 8.989179614990159e-13,
+          "cluster_ci95_low": 0.15,
+          "cluster_ci95_high": 0.67,
+          "cluster_p_value": 0.002863437228675081,
+          "e_value_point": 2.98,
+          "e_value_ci": 2.42,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 15.13,
+          "e_value_point_cluster": 2.98,
+          "e_value_ci_cluster": 1.74
+        },
+        "is_mfr_report": {
+          "aOR": 0.49,
+          "ci95_low": 0.2,
+          "ci95_high": 1.18,
+          "p_value": 0.11322532339081179,
+          "cluster_ci95_low": 0.2,
+          "cluster_ci95_high": 1.22,
+          "cluster_p_value": 0.1264710213825876,
+          "e_value_point": 2.21,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 15.13,
+          "e_value_point_cluster": 2.21,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 2.46,
+          "ci95_low": 1.74,
+          "ci95_high": 3.47,
+          "p_value": 3.017380002494707e-07,
+          "cluster_ci95_low": 1.64,
+          "cluster_ci95_high": 3.69,
+          "cluster_p_value": 1.260339333853814e-05,
+          "e_value_point": 2.51,
+          "e_value_ci": 1.97,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 15.13,
+          "e_value_point_cluster": 2.51,
+          "e_value_ci_cluster": 1.88
+        }
+      }
+    },
+    "symmetric_cfs_death": {
+      "label": "Symmetric Narrative-Present CFS, Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 2815,
+      "events": 239,
+      "prevalence_pct": 8.49,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.31,
+          "ci95_low": 0.8,
+          "ci95_high": 2.16,
+          "p_value": 0.28568796244693917,
+          "cluster_ci95_low": 0.39,
+          "cluster_ci95_high": 4.36,
+          "cluster_p_value": 0.6575360229605833,
+          "e_value_point": 1.95,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.49,
+          "e_value_point_cluster": 1.95,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.7,
+          "ci95_low": 1.72,
+          "ci95_high": 4.25,
+          "p_value": 1.7599429852737117e-05,
+          "cluster_ci95_low": 0.55,
+          "cluster_ci95_high": 13.27,
+          "cluster_p_value": 0.22169042957358565,
+          "e_value_point": 4.84,
+          "e_value_ci": 2.82,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.49,
+          "e_value_point_cluster": 4.84,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 10.53,
+          "ci95_low": 7.13,
+          "ci95_high": 15.55,
+          "p_value": 2.8248025539180687e-32,
+          "cluster_ci95_low": 2.93,
+          "cluster_ci95_high": 37.8,
+          "cluster_p_value": 0.00030644649442381985,
+          "e_value_point": 5.94,
+          "e_value_ci": 4.78,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 25.05,
+          "e_value_point_cluster": 5.94,
+          "e_value_ci_cluster": 2.82
+        },
+        "era_ge2021": {
+          "aOR": 0.39,
+          "ci95_low": 0.28,
+          "ci95_high": 0.53,
+          "p_value": 6.037579017606763e-09,
+          "cluster_ci95_low": 0.19,
+          "cluster_ci95_high": 0.82,
+          "cluster_p_value": 0.01259198392609885,
+          "e_value_point": 4.58,
+          "e_value_ci": 3.15,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.49,
+          "e_value_point_cluster": 4.58,
+          "e_value_ci_cluster": 1.75
+        },
+        "is_mfr_report": {
+          "aOR": 0.76,
+          "ci95_low": 0.34,
+          "ci95_high": 1.74,
+          "p_value": 0.5229133178170376,
+          "cluster_ci95_low": 0.34,
+          "cluster_ci95_high": 1.7,
+          "cluster_p_value": 0.5099707336825127,
+          "e_value_point": 1.94,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.49,
+          "e_value_point_cluster": 1.94,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 2.9,
+          "ci95_low": 2.07,
+          "ci95_high": 4.07,
+          "p_value": 5.741403221356894e-10,
+          "cluster_ci95_low": 2.03,
+          "cluster_ci95_high": 4.16,
+          "cluster_p_value": 6.220508371777694e-09,
+          "e_value_point": 5.25,
+          "e_value_ci": 3.56,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 8.49,
+          "e_value_point_cluster": 5.25,
+          "e_value_ci_cluster": 3.47
+        }
+      }
+    },
+    "symmetric_severe_harm": {
+      "label": "Symmetric Narrative-Present Severe Harm, Ref=GEI",
+      "formula": "is_severe_harm ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 2749,
+      "events": 1626,
+      "prevalence_pct": 59.15,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.4,
+          "ci95_low": 1.13,
+          "ci95_high": 1.72,
+          "p_value": 0.0018589678606150393,
+          "cluster_ci95_low": 0.59,
+          "cluster_ci95_high": 3.28,
+          "cluster_p_value": 0.443052183463138,
+          "e_value_point": 1.65,
+          "e_value_ci": 1.32,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.15,
+          "e_value_point_cluster": 1.65,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.73,
+          "ci95_low": 2.15,
+          "ci95_high": 3.46,
+          "p_value": 1.235379112431991e-16,
+          "cluster_ci95_low": 1.73,
+          "cluster_ci95_high": 4.29,
+          "cluster_p_value": 1.5116373511045109e-05,
+          "e_value_point": 2.69,
+          "e_value_ci": 2.29,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 66.22,
+          "e_value_point_cluster": 2.69,
+          "e_value_ci_cluster": 1.96
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 65.27,
+          "ci95_low": 35.11,
+          "ci95_high": 121.34,
+          "p_value": 7.806216790654468e-40,
+          "cluster_ci95_low": 41.29,
+          "cluster_ci95_high": 103.18,
+          "cluster_p_value": 1.5238151499411916e-71,
+          "e_value_point": 15.64,
+          "e_value_ci": 11.33,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 97.65,
+          "e_value_point_cluster": 15.64,
+          "e_value_ci_cluster": 12.33
+        },
+        "era_ge2021": {
+          "aOR": 0.72,
+          "ci95_low": 0.59,
+          "ci95_high": 0.88,
+          "p_value": 0.0012826976885421688,
+          "cluster_ci95_low": 0.24,
+          "cluster_ci95_high": 2.18,
+          "cluster_p_value": 0.5584354981437513,
+          "e_value_point": 1.64,
+          "e_value_ci": 1.33,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.15,
+          "e_value_point_cluster": 1.64,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_mfr_report": {
+          "aOR": 1.59,
+          "ci95_low": 0.97,
+          "ci95_high": 2.59,
+          "p_value": 0.06476141445716917,
+          "cluster_ci95_low": 0.67,
+          "cluster_ci95_high": 3.74,
+          "cluster_p_value": 0.29000090445360815,
+          "e_value_point": 1.83,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.15,
+          "e_value_point_cluster": 1.83,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 8.5,
+          "ci95_low": 6.08,
+          "ci95_high": 11.9,
+          "p_value": 9.105657007050105e-36,
+          "cluster_ci95_low": 3.57,
+          "cluster_ci95_high": 20.27,
+          "cluster_p_value": 1.3756502792949711e-06,
+          "e_value_point": 5.28,
+          "e_value_ci": 4.37,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 59.15,
+          "e_value_point_cluster": 5.28,
+          "e_value_ci_cluster": 3.18
+        }
+      }
+    },
+    "symmetric_collider_death": {
+      "label": "Symmetric Narrative-Present Collider Lethality, Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 1626,
+      "events": 239,
+      "prevalence_pct": 14.7,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.07,
+          "ci95_low": 0.64,
+          "ci95_high": 1.79,
+          "p_value": 0.7870699223313535,
+          "cluster_ci95_low": 0.4,
+          "cluster_ci95_high": 2.86,
+          "cluster_p_value": 0.888496576976639,
+          "e_value_point": 1.35,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.7,
+          "e_value_point_cluster": 1.35,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 1.75,
+          "ci95_low": 1.1,
+          "ci95_high": 2.78,
+          "p_value": 0.017978195894948226,
+          "cluster_ci95_low": 0.43,
+          "cluster_ci95_high": 7.17,
+          "cluster_p_value": 0.4362066025410424,
+          "e_value_point": 2.9,
+          "e_value_ci": 1.43,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.7,
+          "e_value_point_cluster": 2.9,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 5.74,
+          "ci95_low": 3.84,
+          "ci95_high": 8.6,
+          "p_value": 2.0030576895652927e-17,
+          "cluster_ci95_low": 1.65,
+          "cluster_ci95_high": 19.99,
+          "cluster_p_value": 0.006015158820771882,
+          "e_value_point": 4.23,
+          "e_value_ci": 3.33,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 27.79,
+          "e_value_point_cluster": 4.23,
+          "e_value_ci_cluster": 1.89
+        },
+        "era_ge2021": {
+          "aOR": 0.32,
+          "ci95_low": 0.23,
+          "ci95_high": 0.44,
+          "p_value": 1.0140396354004258e-11,
+          "cluster_ci95_low": 0.14,
+          "cluster_ci95_high": 0.72,
+          "cluster_p_value": 0.005762602909583605,
+          "e_value_point": 5.72,
+          "e_value_ci": 3.94,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.7,
+          "e_value_point_cluster": 5.72,
+          "e_value_ci_cluster": 2.13
+        },
+        "is_mfr_report": {
+          "aOR": 0.49,
+          "ci95_low": 0.2,
+          "ci95_high": 1.18,
+          "p_value": 0.10946963542470281,
+          "cluster_ci95_low": 0.19,
+          "cluster_ci95_high": 1.22,
+          "cluster_p_value": 0.12599177677722445,
+          "e_value_point": 3.53,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.7,
+          "e_value_point_cluster": 3.53,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 2.47,
+          "ci95_low": 1.75,
+          "ci95_high": 3.5,
+          "p_value": 3.0307504794817627e-07,
+          "cluster_ci95_low": 1.65,
+          "cluster_ci95_high": 3.72,
+          "cluster_p_value": 1.3004761134538854e-05,
+          "e_value_point": 4.38,
+          "e_value_ci": 2.89,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.7,
+          "e_value_point_cluster": 4.38,
+          "e_value_ci_cluster": 2.68
+        }
+      }
+    },
+    "hcc_explicit_cfs_death": {
+      "label": "HCC-Explicit CFS, Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report + is_literature",
+      "n": 486,
+      "events": 109,
+      "prevalence_pct": 22.43,
+      "n_manufacturer_clusters": 11,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 8,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 0.8,
+          "ci95_low": 0.27,
+          "ci95_high": 2.38,
+          "p_value": 0.6894420902685872,
+          "cluster_ci95_low": 0.29,
+          "cluster_ci95_high": 2.25,
+          "cluster_p_value": 0.6727519930983832,
+          "e_value_point": 1.48,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 22.43,
+          "e_value_point_cluster": 1.48,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.29,
+          "ci95_low": 1.05,
+          "ci95_high": 4.99,
+          "p_value": 0.03751701685249955,
+          "cluster_ci95_low": 1.13,
+          "cluster_ci95_high": 4.63,
+          "cluster_p_value": 0.021285865922107332,
+          "e_value_point": 2.39,
+          "e_value_ci": 1.18,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 22.43,
+          "e_value_point_cluster": 2.39,
+          "e_value_ci_cluster": 1.32
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 5.59,
+          "ci95_low": 2.9,
+          "ci95_high": 10.78,
+          "p_value": 2.8911836802171607e-07,
+          "cluster_ci95_low": 3.16,
+          "cluster_ci95_high": 9.87,
+          "cluster_p_value": 3.2400477112998276e-09,
+          "e_value_point": 4.16,
+          "e_value_ci": 2.79,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 39.46,
+          "e_value_point_cluster": 4.16,
+          "e_value_ci_cluster": 2.95
+        },
+        "era_ge2021": {
+          "aOR": 0.54,
+          "ci95_low": 0.3,
+          "ci95_high": 0.97,
+          "p_value": 0.03904026402123588,
+          "cluster_ci95_low": 0.3,
+          "cluster_ci95_high": 0.98,
+          "cluster_p_value": 0.04178015670208984,
+          "e_value_point": 2.07,
+          "e_value_ci": 1.14,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 22.43,
+          "e_value_point_cluster": 2.07,
+          "e_value_ci_cluster": 1.12
+        },
+        "is_mfr_report": {
+          "aOR": 0.93,
+          "ci95_low": 0.23,
+          "ci95_high": 3.76,
+          "p_value": 0.9245978680300984,
+          "cluster_ci95_low": 0.37,
+          "cluster_ci95_high": 2.35,
+          "cluster_p_value": 0.88634283806862,
+          "e_value_point": 1.22,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 22.43,
+          "e_value_point_cluster": 1.22,
+          "e_value_ci_cluster": 1.0
+        },
+        "is_literature": {
+          "aOR": 1.09,
+          "ci95_low": 0.65,
+          "ci95_high": 1.82,
+          "p_value": 0.747115848946494,
+          "cluster_ci95_low": 0.81,
+          "cluster_ci95_high": 1.45,
+          "cluster_p_value": 0.566249080821389,
+          "e_value_point": 1.26,
+          "e_value_ci": 1.0,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 22.43,
+          "e_value_point_cluster": 1.26,
+          "e_value_ci_cluster": 1.0
+        }
+      }
+    },
+    "spontaneous_cfs_death": {
+      "label": "Spontaneous-Only CFS, Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report",
+      "n": 2465,
+      "events": 185,
+      "prevalence_pct": 7.51,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 1.19,
+          "ci95_low": 0.63,
+          "ci95_high": 2.22,
+          "p_value": 0.5957648568907014,
+          "cluster_ci95_low": 0.28,
+          "cluster_ci95_high": 4.93,
+          "cluster_p_value": 0.8153451095646282,
+          "e_value_point": 1.65,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 7.51,
+          "e_value_point_cluster": 1.65,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 3.6,
+          "ci95_low": 2.13,
+          "ci95_high": 6.09,
+          "p_value": 1.6431856245952356e-06,
+          "cluster_ci95_low": 0.63,
+          "cluster_ci95_high": 20.55,
+          "cluster_p_value": 0.1489880383274678,
+          "e_value_point": 6.67,
+          "e_value_ci": 3.69,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 7.64,
+          "e_value_point_cluster": 6.67,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 13.59,
+          "ci95_low": 8.67,
+          "ci95_high": 21.29,
+          "p_value": 4.743039739722347e-30,
+          "cluster_ci95_low": 3.3,
+          "cluster_ci95_high": 55.98,
+          "cluster_p_value": 0.00030307363409870643,
+          "e_value_point": 6.83,
+          "e_value_ci": 5.34,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 21.73,
+          "e_value_point_cluster": 6.83,
+          "e_value_ci_cluster": 3.03
+        },
+        "era_ge2021": {
+          "aOR": 0.29,
+          "ci95_low": 0.2,
+          "ci95_high": 0.42,
+          "p_value": 2.3522114897531554e-10,
+          "cluster_ci95_low": 0.12,
+          "cluster_ci95_high": 0.7,
+          "cluster_p_value": 0.005659562705990281,
+          "e_value_point": 6.4,
+          "e_value_ci": 4.16,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 7.51,
+          "e_value_point_cluster": 6.4,
+          "e_value_ci_cluster": 2.23
+        },
+        "is_mfr_report": {
+          "aOR": 0.9,
+          "ci95_low": 0.39,
+          "ci95_high": 2.06,
+          "p_value": 0.8012109362688573,
+          "cluster_ci95_low": 0.51,
+          "cluster_ci95_high": 1.59,
+          "cluster_p_value": 0.7127179839218887,
+          "e_value_point": 1.47,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 7.51,
+          "e_value_point_cluster": 1.47,
+          "e_value_ci_cluster": 1.0
+        }
+      }
+    },
+    "spontaneous_collider_death": {
+      "label": "Spontaneous-Only Collider Lethality, Ref=GEI",
+      "formula": "is_death ~ C(plat_cat) + era_ge2021 + is_mfr_report",
+      "n": 1311,
+      "events": 185,
+      "prevalence_pct": 14.11,
+      "n_manufacturer_clusters": 12,
+      "clusters_by_platform": {
+        "GEI": 5,
+        "NEY": 5,
+        "KRD": 9,
+        "NAW": 3
+      },
+      "terms": {
+        "C(plat_cat)[T.NEY]": {
+          "aOR": 0.9,
+          "ci95_low": 0.47,
+          "ci95_high": 1.71,
+          "p_value": 0.7493105021249092,
+          "cluster_ci95_low": 0.24,
+          "cluster_ci95_high": 3.34,
+          "cluster_p_value": 0.8756597488506,
+          "e_value_point": 1.46,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.11,
+          "e_value_point_cluster": 1.46,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.KRD]": {
+          "aOR": 2.12,
+          "ci95_low": 1.24,
+          "ci95_high": 3.64,
+          "p_value": 0.006258525701996386,
+          "cluster_ci95_low": 0.34,
+          "cluster_ci95_high": 13.07,
+          "cluster_p_value": 0.41748741781467835,
+          "e_value_point": 3.66,
+          "e_value_ci": 1.78,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.11,
+          "e_value_point_cluster": 3.66,
+          "e_value_ci_cluster": 1.0
+        },
+        "C(plat_cat)[T.NAW]": {
+          "aOR": 5.96,
+          "ci95_low": 3.75,
+          "ci95_high": 9.48,
+          "p_value": 4.71051358436428e-14,
+          "cluster_ci95_low": 1.28,
+          "cluster_ci95_high": 27.83,
+          "cluster_p_value": 0.02314296761419774,
+          "e_value_point": 4.32,
+          "e_value_ci": 3.28,
+          "transform": "common_outcome_sqrt_OR",
+          "outcome_prevalence_pct": 24.83,
+          "e_value_point_cluster": 4.32,
+          "e_value_ci_cluster": 1.51
+        },
+        "era_ge2021": {
+          "aOR": 0.27,
+          "ci95_low": 0.18,
+          "ci95_high": 0.41,
+          "p_value": 1.8536765692745097e-10,
+          "cluster_ci95_low": 0.11,
+          "cluster_ci95_high": 0.67,
+          "cluster_p_value": 0.004286352462850145,
+          "e_value_point": 6.73,
+          "e_value_ci": 4.33,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.11,
+          "e_value_point_cluster": 6.73,
+          "e_value_ci_cluster": 2.37
+        },
+        "is_mfr_report": {
+          "aOR": 0.46,
+          "ci95_low": 0.19,
+          "ci95_high": 1.14,
+          "p_value": 0.09342926063965205,
+          "cluster_ci95_low": 0.19,
+          "cluster_ci95_high": 1.14,
+          "cluster_p_value": 0.09311944593087591,
+          "e_value_point": 3.73,
+          "e_value_ci": 1.0,
+          "transform": "rare_outcome_direct_OR",
+          "outcome_prevalence_pct": 14.11,
+          "e_value_point_cluster": 3.73,
+          "e_value_ci_cluster": 1.0
+        }
+      }
+    }
+  },
+  "krd_internal_microsphere_vs_coil": {
+    "n_total": 451,
+    "death_microsphere_vs_coil": {
+      "aOR": 6.9,
+      "ci95_low": 3.26,
+      "ci95_high": 14.61,
+      "p_value": 4.387283614052771e-07,
+      "e_value_point": 4.7,
+      "e_value_ci": 3.01,
+      "transform": "common_outcome_sqrt_OR",
+      "outcome_prevalence_pct": 21.15
+    },
+    "severe_harm_microsphere_vs_coil": {
+      "aOR": 10.3,
+      "ci95_low": 5.3,
+      "ci95_high": 20.03,
+      "p_value": 6.3025638735262044e-12,
+      "e_value_point": 5.87,
+      "e_value_ci": 4.03,
+      "transform": "common_outcome_sqrt_OR",
+      "outcome_prevalence_pct": 92.76
+    }
+  },
+  "y90_regulatory_milestones": {
+    "milestones": {
+      "TheraSphere_HDE": "1999-12-10",
+      "SIR_Spheres_mCRC_PMA_P990065": "2002-03-05",
+      "TheraSphere_HCC_PMA_P200029": "2021-03-17",
+      "SIR_Spheres_HCC_DOORwaY90_P990065_S014": "2025-07-01"
+    },
+    "firth_naw_only": {
+      "Intercept": {
+        "coef": -0.738,
+        "se": 0.1409,
+        "aOR": 0.48,
+        "ci95_low": 0.36,
+        "ci95_high": 0.63,
+        "p_value": 1.6314985273879756e-07
+      },
+      "SIR_Spheres_vs_TheraSphere": {
+        "coef": 0.0666,
+        "se": 0.3329,
+        "aOR": 1.07,
+        "ci95_low": 0.56,
+        "ci95_high": 2.05,
+        "p_value": 0.8413528008822708
+      },
+      "Era_2021_2025_vs_Pre2021": {
+        "coef": -1.1873,
+        "se": 0.2255,
+        "aOR": 0.31,
+        "ci95_low": 0.2,
+        "ci95_high": 0.47,
+        "p_value": 1.4078076238099868e-07
+      },
+      "Era_PostJul2025_vs_Pre2021": {
+        "coef": -2.4062,
+        "se": 0.665,
+        "aOR": 0.09,
+        "ci95_low": 0.02,
+        "ci95_high": 0.33,
+        "p_value": 0.0002964878084719125
+      },
+      "Literature_Report": {
+        "coef": 0.7778,
+        "se": 0.2586,
+        "aOR": 2.18,
+        "ci95_low": 1.31,
+        "ci95_high": 3.61,
+        "p_value": 0.002633981541966035
+      }
+    },
+    "firth_brand_inclusive_732": {
+      "Intercept": {
+        "coef": -0.8878,
+        "se": 0.1148,
+        "aOR": 0.41,
+        "ci95_low": 0.33,
+        "ci95_high": 0.52,
+        "p_value": 1.0436096431476471e-14
+      },
+      "SIR_Spheres_vs_TheraSphere": {
+        "coef": -0.0534,
+        "se": 0.3164,
+        "aOR": 0.95,
+        "ci95_low": 0.51,
+        "ci95_high": 1.76,
+        "p_value": 0.8660816735242034
+      },
+      "Era_2021_2025_vs_Pre2021": {
+        "coef": -1.0998,
+        "se": 0.2203,
+        "aOR": 0.33,
+        "ci95_low": 0.22,
+        "ci95_high": 0.51,
+        "p_value": 5.980852704201567e-07
+      },
+      "Era_PostJul2025_vs_Pre2021": {
+        "coef": -2.2531,
+        "se": 0.6621,
+        "aOR": 0.11,
+        "ci95_low": 0.03,
+        "ci95_high": 0.38,
+        "p_value": 0.0006668380734136115
+      },
+      "Literature_Report": {
+        "coef": 0.797,
+        "se": 0.2473,
+        "aOR": 2.22,
+        "ci95_low": 1.37,
+        "ci95_high": 3.6,
+        "p_value": 0.0012691313371853141
+      }
+    },
+    "era_stratified_table": {
+      "NAW_Only": {
+        "TheraSphere_Glass__Pre_Mar2021_HDE_Era": {
+          "n": 259,
+          "deaths": 98,
+          "cfs_pct": 37.84,
+          "ci95": [
+            32.15,
+            43.88
+          ],
+          "eb_shrunk_cfs_pct": 37.3
+        },
+        "TheraSphere_Glass__2021_2025_Post_TheraSphere_PMA": {
+          "n": 218,
+          "deaths": 26,
+          "cfs_pct": 11.93,
+          "ci95": [
+            8.27,
+            16.9
+          ],
+          "eb_shrunk_cfs_pct": 12.5
+        },
+        "TheraSphere_Glass__Post_Jul2025_DOORwaY90": {
+          "n": 49,
+          "deaths": 2,
+          "cfs_pct": 4.08,
+          "ci95": [
+            1.13,
+            13.71
+          ],
+          "eb_shrunk_cfs_pct": 7.5
+        },
+        "SIR_Spheres_Resin__Pre_Mar2021_HDE_Era": {
+          "n": 39,
+          "deaths": 8,
+          "cfs_pct": 20.51,
+          "ci95": [
+            10.78,
+            35.53
+          ],
+          "eb_shrunk_cfs_pct": 21.2
+        },
+        "SIR_Spheres_Resin__2021_2025_Post_TheraSphere_PMA": {
+          "n": 14,
+          "deaths": 7,
+          "cfs_pct": 50.0,
+          "ci95": [
+            26.8,
+            73.2
+          ],
+          "eb_shrunk_cfs_pct": 39.2
+        },
+        "SIR_Spheres_Resin__Post_Jul2025_DOORwaY90": {
+          "n": 4,
+          "deaths": 0,
+          "cfs_pct": 0.0,
+          "ci95": [
+            0.0,
+            48.99
+          ],
+          "eb_shrunk_cfs_pct": 17.1
+        }
+      },
+      "Brand_Inclusive_732": {
+        "TheraSphere_Glass__Pre_Mar2021_HDE_Era": {
+          "n": 400,
+          "deaths": 130,
+          "cfs_pct": 32.5,
+          "ci95": [
+            28.1,
+            37.24
+          ],
+          "eb_shrunk_cfs_pct": 32.3
+        },
+        "TheraSphere_Glass__2021_2025_Post_TheraSphere_PMA": {
+          "n": 218,
+          "deaths": 26,
+          "cfs_pct": 11.93,
+          "ci95": [
+            8.27,
+            16.9
+          ],
+          "eb_shrunk_cfs_pct": 12.5
+        },
+        "TheraSphere_Glass__Post_Jul2025_DOORwaY90": {
+          "n": 49,
+          "deaths": 2,
+          "cfs_pct": 4.08,
+          "ci95": [
+            1.13,
+            13.71
+          ],
+          "eb_shrunk_cfs_pct": 7.5
+        },
+        "SIR_Spheres_Resin__Pre_Mar2021_HDE_Era": {
+          "n": 49,
+          "deaths": 10,
+          "cfs_pct": 20.41,
+          "ci95": [
+            11.48,
+            33.64
+          ],
+          "eb_shrunk_cfs_pct": 21.0
+        },
+        "SIR_Spheres_Resin__2021_2025_Post_TheraSphere_PMA": {
+          "n": 12,
+          "deaths": 5,
+          "cfs_pct": 41.67,
+          "ci95": [
+            19.33,
+            68.05
+          ],
+          "eb_shrunk_cfs_pct": 33.6
+        },
+        "SIR_Spheres_Resin__Post_Jul2025_DOORwaY90": {
+          "n": 4,
+          "deaths": 0,
+          "cfs_pct": 0.0,
+          "ci95": [
+            0.0,
+            48.99
+          ],
+          "eb_shrunk_cfs_pct": 17.1
+        }
+      }
+    }
+  },
+  "multiverse_16_specs": [
+    {
+      "spec_id": "S01_Primary_All4_Unadj",
+      "n": 2895,
+      "events": 254,
+      "ref": "GEI",
+      "aOR": 8.34,
+      "ci95_low": 5.75,
+      "ci95_high": 12.09,
+      "p_value": 4.5058534365306046e-29,
+      "e_value_point": 5.22,
+      "e_value_ci": 4.23,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S02_Primary_All4_FullAdj",
+      "n": 2895,
+      "events": 254,
+      "ref": "GEI",
+      "aOR": 10.53,
+      "ci95_low": 7.17,
+      "ci95_high": 15.45,
+      "p_value": 2.4883179442747612e-33,
+      "e_value_point": 5.94,
+      "e_value_ci": 4.8,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S03_Primary_All4_VendorCluster",
+      "n": 2895,
+      "events": 254,
+      "ref": "GEI",
+      "aOR": 10.53,
+      "ci95_low": 3.09,
+      "ci95_high": 35.82,
+      "p_value": 0.0001646450216443151,
+      "e_value_point": 5.94,
+      "e_value_ci": 2.91,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "manufacturer_cluster"
+    },
+    {
+      "spec_id": "S04_NonHepatic_Excluded",
+      "n": 2893,
+      "events": 253,
+      "ref": "GEI",
+      "aOR": 10.45,
+      "ci95_low": 7.12,
+      "ci95_high": 15.33,
+      "p_value": 4.4762591877363534e-33,
+      "e_value_point": 5.92,
+      "e_value_ci": 4.78,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S05_Symmetric_Narrative_Present",
+      "n": 2815,
+      "events": 239,
+      "ref": "GEI",
+      "aOR": 10.53,
+      "ci95_low": 7.13,
+      "ci95_high": 15.55,
+      "p_value": 2.8248025539180687e-32,
+      "e_value_point": 5.94,
+      "e_value_ci": 4.78,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S06_HCC_Explicit_Only",
+      "n": 486,
+      "events": 109,
+      "ref": "GEI",
+      "aOR": 5.59,
+      "ci95_low": 2.9,
+      "ci95_high": 10.78,
+      "p_value": 2.8911836802171607e-07,
+      "e_value_point": 4.16,
+      "e_value_ci": 2.79,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S07_mCRC_OtherLiver_Only",
+      "n": 176,
+      "events": 35,
+      "ref": "GEI",
+      "aOR": 3.86,
+      "ci95_low": 0.97,
+      "ci95_high": 15.36,
+      "p_value": 0.05562722034854948,
+      "e_value_point": 3.34,
+      "e_value_ci": 1.0,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S08_Spontaneous_Clinical_Only",
+      "n": 2465,
+      "events": 185,
+      "ref": "GEI",
+      "aOR": 13.59,
+      "ci95_low": 8.67,
+      "ci95_high": 21.29,
+      "p_value": 4.743039739722347e-30,
+      "e_value_point": 6.83,
+      "e_value_ci": 5.34,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S09_Manufacturer_Reports_Only",
+      "n": 2797,
+      "events": 247,
+      "ref": "GEI",
+      "aOR": 10.13,
+      "ci95_low": 6.89,
+      "ci95_high": 14.9,
+      "p_value": 5.809484351940495e-32,
+      "e_value_point": 5.82,
+      "e_value_ci": 4.69,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S10_Contemporary_2015_2026",
+      "n": 2081,
+      "events": 195,
+      "ref": "GEI",
+      "aOR": 9.97,
+      "ci95_low": 5.73,
+      "ci95_high": 17.36,
+      "p_value": 4.3070422177161525e-16,
+      "e_value_point": 5.77,
+      "e_value_ci": 4.22,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S11_PostPMA_2021_2026",
+      "n": 1101,
+      "events": 72,
+      "ref": "GEI",
+      "aOR": 3.99,
+      "ci95_low": 1.86,
+      "ci95_high": 8.57,
+      "p_value": 0.0003813089971620512,
+      "e_value_point": 7.45,
+      "e_value_ci": 3.13,
+      "e_transform": "rare_outcome_direct_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S12_Pure_Subtype_RFA_and_Beads",
+      "n": 2276,
+      "events": 232,
+      "ref": "GEI",
+      "aOR": 11.06,
+      "ci95_low": 7.12,
+      "ci95_high": 17.16,
+      "p_value": 8.7820793384767e-27,
+      "e_value_point": 6.11,
+      "e_value_ci": 4.78,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S13_Brand_Inclusive_Y90_DCBead",
+      "n": 2723,
+      "events": 301,
+      "ref": "GEI",
+      "aOR": 8.78,
+      "ci95_low": 6.05,
+      "ci95_high": 12.75,
+      "p_value": 2.8866455172589672e-30,
+      "e_value_point": 5.38,
+      "e_value_ci": 4.35,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S14_Collider_Death_vs_Injury",
+      "n": 1679,
+      "events": 254,
+      "ref": "GEI",
+      "aOR": 5.9,
+      "ci95_low": 3.97,
+      "ci95_high": 8.79,
+      "p_value": 2.1881011881182054e-18,
+      "e_value_point": 4.29,
+      "e_value_ci": 3.4,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S15_Collider_Symmetric_Death_vs_Inj",
+      "n": 1626,
+      "events": 239,
+      "ref": "GEI",
+      "aOR": 5.74,
+      "ci95_low": 3.84,
+      "ci95_high": 8.6,
+      "p_value": 2.0030576895652927e-17,
+      "e_value_point": 4.23,
+      "e_value_ci": 3.33,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    },
+    {
+      "spec_id": "S16_Y90_vs_Hepatic_MWA_NEY",
+      "n": 2895,
+      "events": 254,
+      "ref": "NEY",
+      "aOR": 7.91,
+      "ci95_low": 5.18,
+      "ci95_high": 12.08,
+      "p_value": 9.22064168535098e-22,
+      "e_value_point": 5.07,
+      "e_value_ci": 3.98,
+      "e_transform": "common_outcome_sqrt_OR",
+      "variance": "model_based"
+    }
+  ],
+  "dual_taxonomy_adjudication": {
+    "total_audited": 454,
+    "all_deaths_census": {
+      "n": 254,
+      "pipeline_ab_cohen_kappa": 0.904,
+      "pipeline_ab_exact_agree_pct": 92.1,
+      "imdrf_vs_consensus_cohen_kappa": 0.427,
+      "imdrf_vs_consensus_exact_agree_pct": 53.1,
+      "imdrf_indeterminate_pct": 34.6,
+      "consensus_indeterminate_pct": 18.1,
+      "consensus_counts": {
+        "REILD_Hepatic_Failure": 54,
+        "NonTarget_Embolization_GI_Lung": 57,
+        "Biliary_Necrosis_Abscess_Sepsis": 21,
+        "Hemorrhage_Vascular_Injury": 48,
+        "Thermal_Collateral_Burn_Perforation": 21,
+        "Pure_Hardware_Malfunction": 7,
+        "Indeterminate_or_Disease_Progression": 46
+      }
+    },
+    "nonfatal_stratified_200": {
+      "n": 200,
+      "pipeline_ab_cohen_kappa": 0.893,
+      "pipeline_ab_exact_agree_pct": 91.5,
+      "imdrf_vs_consensus_cohen_kappa": 0.523,
+      "imdrf_vs_consensus_exact_agree_pct": 62.0,
+      "imdrf_indeterminate_pct": 25.0,
+      "consensus_indeterminate_pct": 13.0,
+      "consensus_counts": {
+        "REILD_Hepatic_Failure": 5,
+        "NonTarget_Embolization_GI_Lung": 40,
+        "Biliary_Necrosis_Abscess_Sepsis": 11,
+        "Hemorrhage_Vascular_Injury": 14,
+        "Thermal_Collateral_Burn_Perforation": 36,
+        "Pure_Hardware_Malfunction": 68,
+        "Indeterminate_or_Disease_Progression": 26
+      }
+    },
+    "combined_454_audit": {
+      "n": 454,
+      "pipeline_ab_cohen_kappa": 0.904,
+      "pipeline_ab_exact_agree_pct": 91.9,
+      "imdrf_vs_consensus_cohen_kappa": 0.493,
+      "imdrf_vs_consensus_exact_agree_pct": 57.0,
+      "imdrf_indeterminate_pct": 30.4,
+      "consensus_indeterminate_pct": 15.9,
+      "consensus_counts": {
+        "REILD_Hepatic_Failure": 59,
+        "NonTarget_Embolization_GI_Lung": 97,
+        "Biliary_Necrosis_Abscess_Sepsis": 32,
+        "Hemorrhage_Vascular_Injury": 62,
+        "Thermal_Collateral_Burn_Perforation": 57,
+        "Pure_Hardware_Malfunction": 75,
+        "Indeterminate_or_Disease_Progression": 72
+      }
+    },
+    "full_corpus_2895": {
+      "n": 2895,
+      "pipeline_ab_cohen_kappa": 0.896,
+      "pipeline_ab_exact_agree_pct": 92.0,
+      "imdrf_vs_consensus_cohen_kappa": 0.597,
+      "imdrf_vs_consensus_exact_agree_pct": 69.1,
+      "imdrf_indeterminate_pct": 21.1,
+      "consensus_indeterminate_pct": 11.4,
+      "consensus_counts": {
+        "REILD_Hepatic_Failure": 160,
+        "NonTarget_Embolization_GI_Lung": 339,
+        "Biliary_Necrosis_Abscess_Sepsis": 128,
+        "Hemorrhage_Vascular_Injury": 203,
+        "Thermal_Collateral_Burn_Perforation": 573,
+        "Pure_Hardware_Malfunction": 1162,
+        "Indeterminate_or_Disease_Progression": 330
+      }
+    },
+    "by_platform_full_2895": {
+      "NAW": {
+        "REILD_Hepatic_Failure": {
+          "n": 120,
+          "pct": 20.4
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 216,
+          "pct": 36.8
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 35,
+          "pct": 6.0
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 34,
+          "pct": 5.8
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 26,
+          "pct": 4.4
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 95,
+          "pct": 16.2
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 61,
+          "pct": 10.4
+        }
+      },
+      "KRD": {
+        "REILD_Hepatic_Failure": {
+          "n": 21,
+          "pct": 4.0
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 97,
+          "pct": 18.4
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 35,
+          "pct": 6.7
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 66,
+          "pct": 12.5
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 9,
+          "pct": 1.7
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 183,
+          "pct": 34.8
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 115,
+          "pct": 21.9
+        }
+      },
+      "NEY": {
+        "REILD_Hepatic_Failure": {
+          "n": 5,
+          "pct": 0.7
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 15,
+          "pct": 2.1
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 32,
+          "pct": 4.4
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 43,
+          "pct": 5.9
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 149,
+          "pct": 20.6
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 399,
+          "pct": 55.1
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 81,
+          "pct": 11.2
+        }
+      },
+      "GEI": {
+        "REILD_Hepatic_Failure": {
+          "n": 14,
+          "pct": 1.3
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 11,
+          "pct": 1.0
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 26,
+          "pct": 2.5
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 60,
+          "pct": 5.7
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 389,
+          "pct": 36.8
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 485,
+          "pct": 45.8
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 73,
+          "pct": 6.9
+        }
+      }
+    },
+    "by_platform_deaths_254": {
+      "NAW": {
+        "REILD_Hepatic_Failure": {
+          "n": 41,
+          "pct": 28.9
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 39,
+          "pct": 27.5
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 10,
+          "pct": 7.0
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 20,
+          "pct": 14.1
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 10,
+          "pct": 7.0
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 1,
+          "pct": 0.7
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 21,
+          "pct": 14.8
+        }
+      },
+      "KRD": {
+        "REILD_Hepatic_Failure": {
+          "n": 4,
+          "pct": 9.1
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 10,
+          "pct": 22.7
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 3,
+          "pct": 6.8
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 12,
+          "pct": 27.3
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 1,
+          "pct": 2.3
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 3,
+          "pct": 6.8
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 11,
+          "pct": 25.0
+        }
+      },
+      "NEY": {
+        "REILD_Hepatic_Failure": {
+          "n": 2,
+          "pct": 6.9
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 5,
+          "pct": 17.2
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 4,
+          "pct": 13.8
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 4,
+          "pct": 13.8
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 3,
+          "pct": 10.3
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 3,
+          "pct": 10.3
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 8,
+          "pct": 27.6
+        }
+      },
+      "GEI": {
+        "REILD_Hepatic_Failure": {
+          "n": 7,
+          "pct": 17.9
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "n": 3,
+          "pct": 7.7
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "n": 4,
+          "pct": 10.3
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "n": 12,
+          "pct": 30.8
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "n": 7,
+          "pct": 17.9
+        },
+        "Pure_Hardware_Malfunction": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "Indeterminate_or_Disease_Progression": {
+          "n": 6,
+          "pct": 15.4
+        }
+      }
+    },
+    "mechanism_ror_by_platform": {
+      "NAW": {
+        "REILD_Hepatic_Failure": {
+          "a": 120,
+          "b": 467,
+          "c": 40,
+          "d": 2268,
+          "ROR": 14.57,
+          "ci95_low": 10.05,
+          "ci95_high": 21.12,
+          "fisher_p": 9.6185547460078e-54,
+          "IC": 1.87,
+          "IC025": 1.57
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 216,
+          "b": 371,
+          "c": 123,
+          "d": 2185,
+          "ROR": 10.34,
+          "ci95_low": 8.08,
+          "ci95_high": 13.24,
+          "fisher_p": 1.179609924792386e-79,
+          "IC": 1.64,
+          "IC025": 1.42
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 35,
+          "b": 552,
+          "c": 93,
+          "d": 2215,
+          "ROR": 1.51,
+          "ci95_low": 1.01,
+          "ci95_high": 2.25,
+          "fisher_p": 0.05502620459376522,
+          "IC": 0.42,
+          "IC025": -0.14
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 34,
+          "b": 553,
+          "c": 169,
+          "d": 2139,
+          "ROR": 0.78,
+          "ci95_low": 0.53,
+          "ci95_high": 1.14,
+          "fisher_p": 0.20612110184701543,
+          "IC": -0.27,
+          "IC025": -0.84
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 26,
+          "b": 561,
+          "c": 547,
+          "d": 1761,
+          "ROR": 0.15,
+          "ci95_low": 0.1,
+          "ci95_high": 0.22,
+          "fisher_p": 7.470947194932801e-32,
+          "IC": -2.14,
+          "IC025": -2.79
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 95,
+          "b": 492,
+          "c": 1067,
+          "d": 1241,
+          "ROR": 0.22,
+          "ci95_low": 0.18,
+          "ci95_high": 0.28,
+          "fisher_p": 7.155477343419425e-44,
+          "IC": -1.31,
+          "IC025": -1.65
+        }
+      },
+      "KRD": {
+        "REILD_Hepatic_Failure": {
+          "a": 21,
+          "b": 505,
+          "c": 139,
+          "d": 2230,
+          "ROR": 0.67,
+          "ci95_low": 0.42,
+          "ci95_high": 1.07,
+          "fisher_p": 0.09203652338409882,
+          "IC": -0.46,
+          "IC025": -1.19
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 97,
+          "b": 429,
+          "c": 242,
+          "d": 2127,
+          "ROR": 1.99,
+          "ci95_low": 1.54,
+          "ci95_high": 2.57,
+          "fisher_p": 4.277203765401944e-07,
+          "IC": 0.65,
+          "IC025": 0.31
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 35,
+          "b": 491,
+          "c": 93,
+          "d": 2276,
+          "ROR": 1.74,
+          "ci95_low": 1.17,
+          "ci95_high": 2.6,
+          "fisher_p": 0.009400101777620283,
+          "IC": 0.58,
+          "IC025": 0.02
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 66,
+          "b": 460,
+          "c": 137,
+          "d": 2232,
+          "ROR": 2.34,
+          "ci95_low": 1.71,
+          "ci95_high": 3.19,
+          "fisher_p": 3.6700598895473965e-07,
+          "IC": 0.83,
+          "IC025": 0.42
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 9,
+          "b": 517,
+          "c": 564,
+          "d": 1805,
+          "ROR": 0.06,
+          "ci95_low": 0.03,
+          "ci95_high": 0.11,
+          "fisher_p": 2.0048217325143292e-42,
+          "IC": -3.46,
+          "IC025": -4.6
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 183,
+          "b": 343,
+          "c": 979,
+          "d": 1390,
+          "ROR": 0.76,
+          "ci95_low": 0.62,
+          "ci95_high": 0.92,
+          "fisher_p": 0.0058802032987866,
+          "IC": -0.21,
+          "IC025": -0.45
+        }
+      },
+      "NEY": {
+        "REILD_Hepatic_Failure": {
+          "a": 5,
+          "b": 719,
+          "c": 155,
+          "d": 2016,
+          "ROR": 0.09,
+          "ci95_low": 0.04,
+          "ci95_high": 0.22,
+          "fisher_p": 2.555813335139667e-14,
+          "IC": -2.88,
+          "IC025": -4.44
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 15,
+          "b": 709,
+          "c": 324,
+          "d": 1847,
+          "ROR": 0.12,
+          "ci95_low": 0.07,
+          "ci95_high": 0.2,
+          "fisher_p": 2.2893695343403256e-26,
+          "IC": -2.46,
+          "IC025": -3.33
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 32,
+          "b": 692,
+          "c": 96,
+          "d": 2075,
+          "ROR": 1.0,
+          "ci95_low": 0.66,
+          "ci95_high": 1.5,
+          "fisher_p": 1.0,
+          "IC": -0.0,
+          "IC025": -0.59
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 43,
+          "b": 681,
+          "c": 160,
+          "d": 2011,
+          "ROR": 0.79,
+          "ci95_low": 0.56,
+          "ci95_high": 1.12,
+          "fisher_p": 0.20784544485146808,
+          "IC": -0.24,
+          "IC025": -0.74
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 149,
+          "b": 575,
+          "c": 424,
+          "d": 1747,
+          "ROR": 1.07,
+          "ci95_low": 0.87,
+          "ci95_high": 1.32,
+          "fisher_p": 0.5536319184605702,
+          "IC": 0.06,
+          "IC025": -0.21
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 399,
+          "b": 325,
+          "c": 763,
+          "d": 1408,
+          "ROR": 2.27,
+          "ci95_low": 1.91,
+          "ci95_high": 2.69,
+          "fisher_p": 6.2936731328475715e-21,
+          "IC": 0.46,
+          "IC025": 0.29
+        }
+      },
+      "GEI": {
+        "REILD_Hepatic_Failure": {
+          "a": 14,
+          "b": 1044,
+          "c": 146,
+          "d": 1691,
+          "ROR": 0.16,
+          "ci95_low": 0.09,
+          "ci95_high": 0.27,
+          "fisher_p": 2.003473777541415e-16,
+          "IC": -2.02,
+          "IC025": -2.93
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 11,
+          "b": 1047,
+          "c": 328,
+          "d": 1509,
+          "ROR": 0.05,
+          "ci95_low": 0.03,
+          "ci95_high": 0.09,
+          "fisher_p": 1.814034420952792e-54,
+          "IC": -3.44,
+          "IC025": -4.46
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 26,
+          "b": 1032,
+          "c": 102,
+          "d": 1735,
+          "ROR": 0.43,
+          "ci95_low": 0.28,
+          "ci95_high": 0.66,
+          "fisher_p": 6.919479127901288e-05,
+          "IC": -0.84,
+          "IC025": -1.49
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 60,
+          "b": 998,
+          "c": 143,
+          "d": 1694,
+          "ROR": 0.71,
+          "ci95_low": 0.52,
+          "ci95_high": 0.97,
+          "fisher_p": 0.03421678129527299,
+          "IC": -0.3,
+          "IC025": -0.73
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 389,
+          "b": 669,
+          "c": 184,
+          "d": 1653,
+          "ROR": 5.22,
+          "ci95_low": 4.29,
+          "ci95_high": 6.36,
+          "fisher_p": 1.5209326776082392e-65,
+          "IC": 0.89,
+          "IC025": 0.72
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 485,
+          "b": 573,
+          "c": 677,
+          "d": 1160,
+          "ROR": 1.45,
+          "ci95_low": 1.24,
+          "ci95_high": 1.69,
+          "fisher_p": 2.280330633658183e-06,
+          "IC": 0.19,
+          "IC025": 0.04
+        }
+      }
+    },
+    "hepatic_positive_narrative_n": 431,
+    "hepatic_positive_narrative_pct": 94.9,
+    "nonhepatic_primary_organ_n": 2,
+    "hepatic_unconfirmed_no_positive_evidence_n": 21,
+    "hepatic_unconfirmed_no_positive_evidence_pct": 4.6,
+    "hepatic_context_ppv_454_pct": 94.9,
+    "hepatic_narrative_explicit_454_pct": 94.9,
+    "multilabel_definition": "Union of affirmative Pipeline A and Pipeline B organ-harm detections across the 5 clinical axes; Pure_Hardware_Malfunction is defined as hardware malfunction without confirmed organ harm and therefore equals its mutually exclusive consensus assignment (strictly guaranteeing exclusive <= multilabel).",
+    "mechanism_ror_multilabel": {
+      "NAW": {
+        "REILD_Hepatic_Failure": {
+          "a": 253,
+          "b": 334,
+          "c": 122,
+          "d": 2186,
+          "ROR": 13.57,
+          "ci95_low": 10.63,
+          "ci95_high": 17.34,
+          "fisher_p": 5.073241321880286e-105,
+          "IC": 1.73,
+          "IC025": 1.52
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 229,
+          "b": 358,
+          "c": 129,
+          "d": 2179,
+          "ROR": 10.8,
+          "ci95_low": 8.47,
+          "ci95_high": 13.78,
+          "fisher_p": 7.441883379573663e-86,
+          "IC": 1.65,
+          "IC025": 1.43
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 59,
+          "b": 528,
+          "c": 170,
+          "d": 2138,
+          "ROR": 1.41,
+          "ci95_low": 1.03,
+          "ci95_high": 1.92,
+          "fisher_p": 0.039407550337474374,
+          "IC": 0.34,
+          "IC025": -0.09
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 78,
+          "b": 509,
+          "c": 335,
+          "d": 1973,
+          "ROR": 0.9,
+          "ci95_low": 0.69,
+          "ci95_high": 1.18,
+          "fisher_p": 0.4678880755382552,
+          "IC": -0.1,
+          "IC025": -0.48
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 49,
+          "b": 538,
+          "c": 673,
+          "d": 1635,
+          "ROR": 0.22,
+          "ci95_low": 0.16,
+          "ci95_high": 0.3,
+          "fisher_p": 1.73114973436174e-29,
+          "IC": -1.57,
+          "IC025": -2.04
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 95,
+          "b": 492,
+          "c": 1067,
+          "d": 1241,
+          "ROR": 0.22,
+          "ci95_low": 0.18,
+          "ci95_high": 0.28,
+          "fisher_p": 7.155477343419425e-44,
+          "IC": -1.31,
+          "IC025": -1.65
+        }
+      },
+      "KRD": {
+        "REILD_Hepatic_Failure": {
+          "a": 57,
+          "b": 469,
+          "c": 318,
+          "d": 2051,
+          "ROR": 0.78,
+          "ci95_low": 0.58,
+          "ci95_high": 1.06,
+          "fisher_p": 0.11462738129891653,
+          "IC": -0.26,
+          "IC025": -0.7
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 99,
+          "b": 427,
+          "c": 259,
+          "d": 2110,
+          "ROR": 1.89,
+          "ci95_low": 1.47,
+          "ci95_high": 2.43,
+          "fisher_p": 2.3505189814652133e-06,
+          "IC": 0.6,
+          "IC025": 0.27
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 50,
+          "b": 476,
+          "c": 179,
+          "d": 2190,
+          "ROR": 1.29,
+          "ci95_low": 0.93,
+          "ci95_high": 1.79,
+          "fisher_p": 0.15250583735460835,
+          "IC": 0.26,
+          "IC025": -0.21
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 129,
+          "b": 397,
+          "c": 284,
+          "d": 2085,
+          "ROR": 2.39,
+          "ci95_low": 1.89,
+          "ci95_high": 3.01,
+          "fisher_p": 2.716184794766595e-12,
+          "IC": 0.78,
+          "IC025": 0.49
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 16,
+          "b": 510,
+          "c": 706,
+          "d": 1663,
+          "ROR": 0.07,
+          "ci95_low": 0.04,
+          "ci95_high": 0.12,
+          "fisher_p": 7.326956772004051e-50,
+          "IC": -3.0,
+          "IC025": -3.84
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 183,
+          "b": 343,
+          "c": 979,
+          "d": 1390,
+          "ROR": 0.76,
+          "ci95_low": 0.62,
+          "ci95_high": 0.92,
+          "fisher_p": 0.0058802032987866,
+          "IC": -0.21,
+          "IC025": -0.45
+        }
+      },
+      "NEY": {
+        "REILD_Hepatic_Failure": {
+          "a": 29,
+          "b": 695,
+          "c": 346,
+          "d": 1825,
+          "ROR": 0.22,
+          "ci95_low": 0.15,
+          "ci95_high": 0.32,
+          "fisher_p": 1.1881297779846095e-19,
+          "IC": -1.68,
+          "IC025": -2.3
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 17,
+          "b": 707,
+          "c": 341,
+          "d": 1830,
+          "ROR": 0.13,
+          "ci95_low": 0.08,
+          "ci95_high": 0.21,
+          "fisher_p": 5.521609893793021e-27,
+          "IC": -2.36,
+          "IC025": -3.18
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 62,
+          "b": 662,
+          "c": 167,
+          "d": 2004,
+          "ROR": 1.12,
+          "ci95_low": 0.83,
+          "ci95_high": 1.52,
+          "fisher_p": 0.4742182002517568,
+          "IC": 0.11,
+          "IC025": -0.31
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 94,
+          "b": 630,
+          "c": 319,
+          "d": 1852,
+          "ROR": 0.87,
+          "ci95_low": 0.68,
+          "ci95_high": 1.11,
+          "fisher_p": 0.2696634868436574,
+          "IC": -0.14,
+          "IC025": -0.48
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 236,
+          "b": 488,
+          "c": 486,
+          "d": 1685,
+          "ROR": 1.68,
+          "ci95_low": 1.39,
+          "ci95_high": 2.02,
+          "fisher_p": 7.729074164383693e-08,
+          "IC": 0.39,
+          "IC025": 0.17
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 399,
+          "b": 325,
+          "c": 763,
+          "d": 1408,
+          "ROR": 2.27,
+          "ci95_low": 1.91,
+          "ci95_high": 2.69,
+          "fisher_p": 6.2936731328475715e-21,
+          "IC": 0.46,
+          "IC025": 0.29
+        }
+      },
+      "GEI": {
+        "REILD_Hepatic_Failure": {
+          "a": 36,
+          "b": 1022,
+          "c": 339,
+          "d": 1498,
+          "ROR": 0.16,
+          "ci95_low": 0.11,
+          "ci95_high": 0.22,
+          "fisher_p": 1.4224917525190119e-36,
+          "IC": -1.91,
+          "IC025": -2.47
+        },
+        "NonTarget_Embolization_GI_Lung": {
+          "a": 13,
+          "b": 1045,
+          "c": 345,
+          "d": 1492,
+          "ROR": 0.05,
+          "ci95_low": 0.03,
+          "ci95_high": 0.09,
+          "fisher_p": 5.643258966881593e-56,
+          "IC": -3.28,
+          "IC025": -4.22
+        },
+        "Biliary_Necrosis_Abscess_Sepsis": {
+          "a": 58,
+          "b": 1000,
+          "c": 171,
+          "d": 1666,
+          "ROR": 0.57,
+          "ci95_low": 0.42,
+          "ci95_high": 0.77,
+          "fisher_p": 0.00019263557942925564,
+          "IC": -0.53,
+          "IC025": -0.96
+        },
+        "Hemorrhage_Vascular_Injury": {
+          "a": 112,
+          "b": 946,
+          "c": 301,
+          "d": 1536,
+          "ROR": 0.6,
+          "ci95_low": 0.48,
+          "ci95_high": 0.76,
+          "fisher_p": 1.5844759767358188e-05,
+          "IC": -0.43,
+          "IC025": -0.74
+        },
+        "Thermal_Collateral_Burn_Perforation": {
+          "a": 421,
+          "b": 637,
+          "c": 301,
+          "d": 1536,
+          "ROR": 3.37,
+          "ci95_low": 2.83,
+          "ci95_high": 4.02,
+          "fisher_p": 2.181462080773012e-43,
+          "IC": 0.67,
+          "IC025": 0.51
+        },
+        "Pure_Hardware_Malfunction": {
+          "a": 485,
+          "b": 573,
+          "c": 677,
+          "d": 1160,
+          "ROR": 1.45,
+          "ci95_low": 1.24,
+          "ci95_high": 1.69,
+          "fisher_p": 2.280330633658183e-06,
+          "IC": 0.19,
+          "IC025": 0.04
+        }
+      }
+    },
+    "platform_priority_sensitivity_deaths": {
+      "NAW": {
+        "deaths": 142,
+        "independent_reild_n": 41,
+        "platform_priority_reild_n": 96
+      },
+      "KRD": {
+        "deaths": 44,
+        "independent_reild_n": 4,
+        "platform_priority_reild_n": 13
+      },
+      "NEY": {
+        "deaths": 29,
+        "independent_reild_n": 2,
+        "platform_priority_reild_n": 2
+      },
+      "GEI": {
+        "deaths": 39,
+        "independent_reild_n": 7,
+        "platform_priority_reild_n": 7
+      },
+      "label_discordant_deaths_n": 65
+    },
+    "death_multilabel_counts": {
+      "NAW": {
+        "n": 142,
+        "REILD_Hepatic_Failure": 96,
+        "NonTarget_Embolization_GI_Lung": 42,
+        "Biliary_Necrosis_Abscess_Sepsis": 14,
+        "Hemorrhage_Vascular_Injury": 37,
+        "Thermal_Collateral_Burn_Perforation": 16,
+        "Pure_Hardware_Malfunction": 1
+      },
+      "KRD": {
+        "n": 44,
+        "REILD_Hepatic_Failure": 13,
+        "NonTarget_Embolization_GI_Lung": 10,
+        "Biliary_Necrosis_Abscess_Sepsis": 6,
+        "Hemorrhage_Vascular_Injury": 15,
+        "Thermal_Collateral_Burn_Perforation": 1,
+        "Pure_Hardware_Malfunction": 3
+      },
+      "NEY": {
+        "n": 29,
+        "REILD_Hepatic_Failure": 4,
+        "NonTarget_Embolization_GI_Lung": 5,
+        "Biliary_Necrosis_Abscess_Sepsis": 9,
+        "Hemorrhage_Vascular_Injury": 5,
+        "Thermal_Collateral_Burn_Perforation": 4,
+        "Pure_Hardware_Malfunction": 3
+      },
+      "GEI": {
+        "n": 39,
+        "REILD_Hepatic_Failure": 10,
+        "NonTarget_Embolization_GI_Lung": 3,
+        "Biliary_Necrosis_Abscess_Sepsis": 7,
+        "Hemorrhage_Vascular_Injury": 16,
+        "Thermal_Collateral_Burn_Perforation": 8,
+        "Pure_Hardware_Malfunction": 0
+      }
+    },
+    "differential_ascertainment": {
+      "retrieval_note": "NAW reports were retrieved by product code without a hepatic-text requirement. KRD, NEY, and GEI reports were retrieved only when the narrative contained hepatic terms (and, for GEI, ablation). Counts below are computed on the frozen downloads.",
+      "NAW": {
+        "Death": {
+          "n": 142,
+          "hepatic_narrative_n": 127,
+          "no_hepatic_narrative_n": 15,
+          "removed_if_hepatic_narrative_required_pct": 10.6
+        },
+        "Injury": {
+          "n": 368,
+          "hepatic_narrative_n": 330,
+          "no_hepatic_narrative_n": 38,
+          "removed_if_hepatic_narrative_required_pct": 10.3
+        },
+        "Malfunction": {
+          "n": 31,
+          "hepatic_narrative_n": 11,
+          "no_hepatic_narrative_n": 20,
+          "removed_if_hepatic_narrative_required_pct": 64.5
+        }
+      },
+      "KRD": {
+        "Death": {
+          "n": 44,
+          "hepatic_narrative_n": 44,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Injury": {
+          "n": 301,
+          "hepatic_narrative_n": 301,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Malfunction": {
+          "n": 176,
+          "hepatic_narrative_n": 176,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        }
+      },
+      "NEY": {
+        "Death": {
+          "n": 29,
+          "hepatic_narrative_n": 29,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Injury": {
+          "n": 340,
+          "hepatic_narrative_n": 340,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Malfunction": {
+          "n": 354,
+          "hepatic_narrative_n": 354,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        }
+      },
+      "GEI": {
+        "Death": {
+          "n": 39,
+          "hepatic_narrative_n": 39,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Injury": {
+          "n": 416,
+          "hepatic_narrative_n": 416,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        },
+        "Malfunction": {
+          "n": 582,
+          "hepatic_narrative_n": 582,
+          "no_hepatic_narrative_n": 0,
+          "removed_if_hepatic_narrative_required_pct": 0.0
+        }
+      }
+    }
+  },
+  "fda_lifecycle_and_survival": {
+    "pma_naw_total": 30,
+    "pma_naw_ge2003_actions": 29,
+    "pma_naw_original_pmas": 2,
+    "k510_totals": {
+      "KRD": 133,
+      "NEY": 69,
+      "GEI_Ablation": 66
+    },
+    "k510_ge2003_counts": {
+      "KRD": 123,
+      "NEY": 66,
+      "GEI_Ablation": 47,
+      "All_510k_ge2003": 236
+    },
+    "recall_summary": {
+      "NAW": {
+        "total_records": 5,
+        "distinct_events": 4,
+        "root_causes": {
+          "Packaging": 1,
+          "Labeling False and Misleading": 1,
+          "Error in labeling": 1,
+          "Component change control": 1
+        }
+      },
+      "KRD": {
+        "total_records": 20,
+        "distinct_events": 13,
+        "root_causes": {
+          "Other": 3,
+          "Process control": 3,
+          "Under Investigation by firm": 2,
+          "Software Manufacturing/Software Deployment": 1,
+          "Employee error": 1,
+          "Material/Component Contamination": 1,
+          "Vendor change control": 1,
+          "Device Design": 1
+        }
+      },
+      "NEY": {
+        "total_records": 27,
+        "distinct_events": 8,
+        "root_causes": {
+          "Process control": 2,
+          "Device Design": 2,
+          "Nonconforming Material/Component": 2,
+          "Under Investigation by firm": 1,
+          "Software design": 1
+        }
+      },
+      "GEI_Ablation": {
+        "total_records": 85,
+        "distinct_events": 39,
+        "root_causes": {
+          "Nonconforming Material/Component": 5,
+          "Other": 5,
+          "Device Design": 5,
+          "Packaging process control": 4,
+          "Under Investigation by firm": 3,
+          "Component design/selection": 2,
+          "Process control": 2,
+          "Labeling Change Control": 1,
+          "Error in labeling": 1,
+          "Process change control": 1,
+          "Mixed-up of materials/components": 1,
+          "Software design (manufacturing process)": 1,
+          "Employee error": 1,
+          "Package design/selection": 1,
+          "Reprocessing Controls": 1,
+          "Incorrect or no expiration date": 1,
+          "Software design": 1,
+          "Packaging": 1,
+          "Software Design Change": 1,
+          "Labeling False and Misleading": 1
+        }
+      }
+    },
+    "km_latency_ge2003": {
+      "All_510k_ge2003": {
+        "n_devices": 236,
+        "n_recalled": 15,
+        "crude_recall_pct": 6.4,
+        "median_latency_recalled_yr": 1.98,
+        "iqr_latency_recalled_yr": [
+          1.78,
+          6.4
+        ],
+        "n_at_risk_3_5_10yr": [
+          192,
+          168,
+          120
+        ],
+        "cum_inc_3yr": [
+          3.7,
+          1.9,
+          7.3
+        ],
+        "cum_inc_5yr": [
+          4.2,
+          2.2,
+          8.0
+        ],
+        "cum_inc_10yr": [
+          8.1,
+          4.9,
+          13.3
+        ]
+      },
+      "KRD_510k_ge2003": {
+        "n_devices": 123,
+        "n_recalled": 10,
+        "crude_recall_pct": 8.1,
+        "median_latency_recalled_yr": 4.96,
+        "iqr_latency_recalled_yr": [
+          1.8,
+          7.23
+        ],
+        "n_at_risk_3_5_10yr": [
+          97,
+          87,
+          62
+        ],
+        "cum_inc_3yr": [
+          3.7,
+          1.4,
+          9.5
+        ],
+        "cum_inc_5yr": [
+          4.7,
+          2.0,
+          10.9
+        ],
+        "cum_inc_10yr": [
+          10.9,
+          5.9,
+          19.4
+        ]
+      },
+      "NEY_510k_ge2003": {
+        "n_devices": 66,
+        "n_recalled": 4,
+        "crude_recall_pct": 6.1,
+        "median_latency_recalled_yr": 1.95,
+        "iqr_latency_recalled_yr": [
+          1.91,
+          3.17
+        ],
+        "n_at_risk_3_5_10yr": [
+          52,
+          42,
+          23
+        ],
+        "cum_inc_3yr": [
+          4.8,
+          1.6,
+          14.3
+        ],
+        "cum_inc_5yr": [
+          4.8,
+          1.6,
+          14.3
+        ],
+        "cum_inc_10yr": [
+          7.9,
+          2.9,
+          20.7
+        ]
+      },
+      "GEI_Ablation_510k_ge2003": {
+        "n_devices": 47,
+        "n_recalled": 1,
+        "crude_recall_pct": 2.1,
+        "median_latency_recalled_yr": 0.93,
+        "iqr_latency_recalled_yr": [
+          0.93,
+          0.93
+        ],
+        "n_at_risk_3_5_10yr": [
+          43,
+          39,
+          35
+        ],
+        "cum_inc_3yr": [
+          2.2,
+          0.3,
+          14.4
+        ],
+        "cum_inc_5yr": [
+          2.2,
+          0.3,
+          14.4
+        ],
+        "cum_inc_10yr": [
+          2.2,
+          0.3,
+          14.4
+        ]
+      },
+      "GEI_LiverDirected_RFA_ge2003": {
+        "n_devices": 13,
+        "n_recalled": 0,
+        "crude_recall_pct": 0.0,
+        "median_latency_recalled_yr": null,
+        "iqr_latency_recalled_yr": null,
+        "n_at_risk_3_5_10yr": [
+          13,
+          12,
+          12
+        ],
+        "cum_inc_3yr": [
+          0.0,
+          0.0,
+          24.7
+        ],
+        "cum_inc_5yr": [
+          0.0,
+          0.0,
+          26.5
+        ],
+        "cum_inc_10yr": [
+          0.0,
+          0.0,
+          26.5
+        ]
+      },
+      "GEI_Nonhepatic_ge2003": {
+        "n_devices": 34,
+        "n_recalled": 1,
+        "crude_recall_pct": 2.9,
+        "median_latency_recalled_yr": 0.93,
+        "iqr_latency_recalled_yr": [
+          0.93,
+          0.93
+        ],
+        "n_at_risk_3_5_10yr": [
+          30,
+          27,
+          23
+        ],
+        "cum_inc_3yr": [
+          3.0,
+          0.4,
+          19.6
+        ],
+        "cum_inc_5yr": [
+          3.0,
+          0.4,
+          19.6
+        ],
+        "cum_inc_10yr": [
+          3.0,
+          0.4,
+          19.6
+        ]
+      },
+      "Modern_2015_2026_510k": {
+        "n_devices": 126,
+        "n_recalled": 9,
+        "crude_recall_pct": 7.1,
+        "median_latency_recalled_yr": 4.16,
+        "iqr_latency_recalled_yr": [
+          1.94,
+          5.96
+        ],
+        "n_at_risk_3_5_10yr": [
+          86,
+          62,
+          16
+        ],
+        "cum_inc_3yr": [
+          3.8,
+          1.4,
+          9.8
+        ],
+        "cum_inc_5yr": [
+          5.2,
+          2.2,
+          12.1
+        ],
+        "cum_inc_10yr": [
+          15.6,
+          7.4,
+          31.0
+        ]
+      }
+    },
+    "logrank_p": {
+      "KRD_vs_NEY": 0.7289,
+      "GEI_vs_KRD": 0.1172,
+      "GEI_vs_NEY": 0.2632,
+      "GEI_liver_directed_vs_KRD": 0.2336,
+      "GEI_liver_directed_vs_NEY": 0.312,
+      "overall_3_510k_platforms_R": 0.2978
+    },
+    "gei_indication_counts_ge2003": {
+      "nonhepatic_or_other_organ": 19,
+      "unspecified_soft_tissue": 15,
+      "liver_directed_rfa": 13
+    },
+    "gei_recalled_devices_ge2003": [
+      {
+        "device_id": "K101111",
+        "device_name": "HALO ABLATION CATHETER MODEL 90-9100, HALO90 ULTRA ABLATION CATHETER MODEL 90-9200",
+        "indication_class": "nonhepatic_or_other_organ",
+        "first_root_cause": "Component design/selection"
+      }
+    ],
+    "r_cox_510k_ge2003": {
+      "n": 236,
+      "events": 15,
+      "logrank_3plat_p": 0.2978,
+      "coefs": [
+        {
+          "exp(coef)": 0.741,
+          "exp(-coef)": 1.3495,
+          "lower .95": 0.23,
+          "upper .95": 2.3869,
+          "_row": "platformNEY"
+        },
+        {
+          "exp(coef)": 0.2661,
+          "exp(-coef)": 3.758,
+          "lower .95": 0.0334,
+          "upper .95": 2.1201,
+          "_row": "platformGEI_Ablation"
+        },
+        {
+          "exp(coef)": 2.0736,
+          "exp(-coef)": 0.4822,
+          "lower .95": 0.7021,
+          "upper .95": 6.1245,
+          "_row": "modern"
+        }
+      ],
+      "pvals": [
+        0.6155,
+        0.2112,
+        0.1869
+      ]
+    }
+  },
+  "tri_national_concordance": {
+    "hc_confirmed_alerts": [
+      {
+        "country": "Canada_HC",
+        "id": "RA-82504",
+        "title": "Embosphere® Microspheres-Syringe",
+        "platform": "DEB_TACE_Embolic",
+        "date_initiated": "2026-08-19",
+        "date_published": "2026-08-19",
+        "recall_class": "Type II",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/embospherer-microspheres-syringe"
+      },
+      {
+        "country": "Canada_HC",
+        "id": "/en/alert-recall/emprint-percutaneous-antenna-thermosphere-technology-large-spherical-ablation-zone",
+        "title": "Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2018-11-16)",
+        "platform": "MWA",
+        "date_initiated": "2018-11-16",
+        "date_published": "2019-01-11",
+        "recall_class": "Medical Device Recall",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/emprint-percutaneous-antenna-thermosphere-technology-large-spherical-ablation-zone"
+      },
+      {
+        "country": "Canada_HC",
+        "id": "/en/alert-recall/emprint-percutaneous-antenna-thermosphere-technology-large-spherical-ablation-zone-0",
+        "title": "Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2019-03-28)",
+        "platform": "MWA",
+        "date_initiated": "2019-03-28",
+        "date_published": "2019-05-03",
+        "recall_class": "Medical Device Recall",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/emprint-percutaneous-antenna-thermosphere-technology-large-spherical-ablation-zone-0"
+      },
+      {
+        "country": "Canada_HC",
+        "id": "/en/alert-recall/solero-generator-2021-07-20",
+        "title": "Solero Generator (2021-07-20)",
+        "platform": "MWA",
+        "date_initiated": "2021-07-20",
+        "date_published": "2021-07-30",
+        "recall_class": "Medical Device Recall",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/solero-generator-2021-07-20"
+      },
+      {
+        "country": "Canada_HC",
+        "id": "/en/alert-recall/solero-mta-system-and-solero-microwave-tissue-ablation-applicator-2019-04-16",
+        "title": "Solero MTA System and Solero Microwave Tissue Ablation Applicator (2019-04-16)",
+        "platform": "MWA",
+        "date_initiated": "2019-04-16",
+        "date_published": "2019-05-10",
+        "recall_class": "Medical Device Recall",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/solero-mta-system-and-solero-microwave-tissue-ablation-applicator-2019-04-16"
+      },
+      {
+        "country": "Canada_HC",
+        "id": "/en/alert-recall/therasphere-administration-set-2021-07-23",
+        "title": "THERASPHERE ADMINISTRATION SET (2021-07-23)",
+        "platform": "Y90_TARE",
+        "date_initiated": "2021-07-23",
+        "date_published": "2021-08-06",
+        "recall_class": "Medical Device Recall",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/therasphere-administration-set-2021-07-23"
+      }
+    ],
+    "mhra_confirmed_alerts": [
+      {
+        "country": "UK_MHRA",
+        "id": "35875465",
+        "title": "MicroVention: LIFEPEARL Drug Elutable Microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "date_published": "2025-06-17",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-june-2025"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2019/002/026/291/011",
+        "title": "TERUMO: LifePearl® microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "date_published": "2019-03-04",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-25-february-2019-1-march-2019"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2015/002/009/081/005",
+        "title": "Biocompatibles UK: Bead Block (Embolic Bead)",
+        "platform": "DEB_TACE_Embolic",
+        "date_published": "2015-02-13",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-february-2015"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2019/004/025/291/005",
+        "title": "AngioDynamics: Solero MTA System and Solero MTA Applicator",
+        "platform": "MWA",
+        "date_published": "2019-06-10",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notice-03-to-07-june-2019"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2017/008/015/131/006",
+        "title": "Covidien (Medtronic): Emprint Percutaneous Ablation Antenna",
+        "platform": "MWA",
+        "date_published": "2017-08-21",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notice-14-to-18-august-2017"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2021/010/001/579/017",
+        "title": "Medtronic: Emprint Ablation Catheter Antenna Kit",
+        "platform": "MWA",
+        "date_published": "2021-10-11",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-04-to-08-october-2021"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2021/007/030/487/001",
+        "title": "Boston Scientific: TheraSphere Administration Sets",
+        "platform": "Y90_TARE",
+        "date_published": "2021-08-09",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-2-to-6-august-2021"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2016/002/026/701/015",
+        "title": "Covidien: Emprint™ Percutaneous Antenna",
+        "platform": "MWA",
+        "date_published": "2016-03-07",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-29-february-to-4-march-2016"
+      },
+      {
+        "country": "UK_MHRA",
+        "id": "2017/004/019/701/019",
+        "title": "HS: AMICA GEN",
+        "platform": "MWA",
+        "date_published": "2017-04-24",
+        "page_link": "https://www.gov.uk/drug-device-alerts/field-safety-notice-18-april-to-21-april-2017"
+      }
+    ],
+    "canada_vs_fda": {
+      "confirmed_hepatic_alerts": 6,
+      "matched_to_fda_180d": 6,
+      "duplicate_notices_same_fda_event": 1,
+      "index_notices": 5,
+      "index_matched_to_fda": 5,
+      "unique_fda_events_matched": 5,
+      "index_matched_within_30d": 5,
+      "unmatched_ex_us_only": 0,
+      "concordance_pct": 100.0,
+      "concordance_alert_level_180d_pct": 100.0,
+      "concordance_index_30d_pct": 100.0,
+      "median_lag_days": 0.0,
+      "iqr_lag_days": [
+        0.0,
+        1.0
+      ],
+      "min_max_lag_days": [
+        -1,
+        9
+      ]
+    },
+    "uk_mhra_vs_fda": {
+      "confirmed_hepatic_alerts": 9,
+      "matched_to_fda_180d": 6,
+      "duplicate_notices_same_fda_event": 0,
+      "index_notices": 9,
+      "index_matched_to_fda": 6,
+      "unique_fda_events_matched": 6,
+      "index_matched_within_30d": 5,
+      "unmatched_ex_us_only": 3,
+      "concordance_pct": 66.7,
+      "concordance_alert_level_180d_pct": 66.7,
+      "concordance_index_30d_pct": 55.6,
+      "median_lag_days": 15.5,
+      "iqr_lag_days": [
+        13.2,
+        18.5
+      ],
+      "min_max_lag_days": [
+        12,
+        54
+      ]
+    },
+    "matched_pairs": [
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "Embosphere_Microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "partner_title": "Embosphere® Microspheres-Syringe",
+        "partner_date": "2026-08-19",
+        "matched_fda": 1,
+        "fda_res_event": "99541",
+        "fda_date_initiated": "2026-08-10",
+        "fda_root_cause": "Process control",
+        "signed_lag_partner_minus_fda_days": 9
+      },
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "Emprint_Antenna",
+        "platform": "MWA",
+        "partner_title": "Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2018-11-16)",
+        "partner_date": "2018-11-16",
+        "matched_fda": 1,
+        "fda_res_event": "81595",
+        "fda_date_initiated": "2018-11-15",
+        "fda_root_cause": "Nonconforming Material/Component",
+        "signed_lag_partner_minus_fda_days": 1
+      },
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "Emprint_Antenna",
+        "platform": "MWA",
+        "partner_title": "Emprint Percutaneous Antenna with Thermosphere Technology Large Spherical Ablation Zone (2019-03-28)",
+        "partner_date": "2019-03-28",
+        "matched_fda": 1,
+        "fda_res_event": "81595",
+        "fda_date_initiated": "2018-11-15",
+        "fda_root_cause": "Nonconforming Material/Component",
+        "signed_lag_partner_minus_fda_days": 133
+      },
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "Solero_Generator",
+        "platform": "MWA",
+        "partner_title": "Solero Generator (2021-07-20)",
+        "partner_date": "2021-07-20",
+        "matched_fda": 1,
+        "fda_res_event": "88444",
+        "fda_date_initiated": "2021-07-20",
+        "fda_root_cause": "Software design",
+        "signed_lag_partner_minus_fda_days": 0
+      },
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "Solero_MTA_Applicator",
+        "platform": "MWA",
+        "partner_title": "Solero MTA System and Solero Microwave Tissue Ablation Applicator (2019-04-16)",
+        "partner_date": "2019-04-16",
+        "matched_fda": 1,
+        "fda_res_event": "82743",
+        "fda_date_initiated": "2019-04-17",
+        "fda_root_cause": "Device Design",
+        "signed_lag_partner_minus_fda_days": -1
+      },
+      {
+        "partner_agency": "Canada_HC",
+        "brand_key": "TheraSphere_AdminSet",
+        "platform": "Y90_TARE",
+        "partner_title": "THERASPHERE ADMINISTRATION SET (2021-07-23)",
+        "partner_date": "2021-07-23",
+        "matched_fda": 1,
+        "fda_res_event": "88369",
+        "fda_date_initiated": "2021-07-23",
+        "fda_root_cause": "Component change control",
+        "signed_lag_partner_minus_fda_days": 0
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "LifePearl_Microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "partner_title": "MicroVention: LIFEPEARL Drug Elutable Microspheres",
+        "partner_date": "2025-06-17",
+        "matched_fda": 1,
+        "fda_res_event": "96915",
+        "fda_date_initiated": "2025-05-29",
+        "fda_root_cause": "Device Design",
+        "signed_lag_partner_minus_fda_days": 19
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "LifePearl_Microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "partner_title": "TERUMO: LifePearl® microspheres",
+        "partner_date": "2019-03-04",
+        "matched_fda": 0,
+        "fda_res_event": "",
+        "fda_date_initiated": "",
+        "fda_root_cause": "",
+        "signed_lag_partner_minus_fda_days": null
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "BeadBlock_Microspheres",
+        "platform": "DEB_TACE_Embolic",
+        "partner_title": "Biocompatibles UK: Bead Block (Embolic Bead)",
+        "partner_date": "2015-02-13",
+        "matched_fda": 0,
+        "fda_res_event": "",
+        "fda_date_initiated": "",
+        "fda_root_cause": "",
+        "signed_lag_partner_minus_fda_days": null
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "Solero_MTA_Applicator",
+        "platform": "MWA",
+        "partner_title": "AngioDynamics: Solero MTA System and Solero MTA Applicator",
+        "partner_date": "2019-06-10",
+        "matched_fda": 1,
+        "fda_res_event": "82743",
+        "fda_date_initiated": "2019-04-17",
+        "fda_root_cause": "Device Design",
+        "signed_lag_partner_minus_fda_days": 54
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "Emprint_Antenna",
+        "platform": "MWA",
+        "partner_title": "Covidien (Medtronic): Emprint Percutaneous Ablation Antenna",
+        "partner_date": "2017-08-21",
+        "matched_fda": 1,
+        "fda_res_event": "79075",
+        "fda_date_initiated": "2017-08-07",
+        "fda_root_cause": "Device Design",
+        "signed_lag_partner_minus_fda_days": 14
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "Emprint_Antenna",
+        "platform": "MWA",
+        "partner_title": "Medtronic: Emprint Ablation Catheter Antenna Kit",
+        "partner_date": "2021-10-11",
+        "matched_fda": 1,
+        "fda_res_event": "88817",
+        "fda_date_initiated": "2021-09-29",
+        "fda_root_cause": "Process control",
+        "signed_lag_partner_minus_fda_days": 12
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "TheraSphere_AdminSet",
+        "platform": "Y90_TARE",
+        "partner_title": "Boston Scientific: TheraSphere Administration Sets",
+        "partner_date": "2021-08-09",
+        "matched_fda": 1,
+        "fda_res_event": "88369",
+        "fda_date_initiated": "2021-07-23",
+        "fda_root_cause": "Component change control",
+        "signed_lag_partner_minus_fda_days": 17
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "Emprint_Antenna",
+        "platform": "MWA",
+        "partner_title": "Covidien: Emprint™ Percutaneous Antenna",
+        "partner_date": "2016-03-07",
+        "matched_fda": 1,
+        "fda_res_event": "73438",
+        "fda_date_initiated": "2016-02-23",
+        "fda_root_cause": "Nonconforming Material/Component",
+        "signed_lag_partner_minus_fda_days": 13
+      },
+      {
+        "partner_agency": "UK_MHRA",
+        "brand_key": "Amica_MWA",
+        "platform": "MWA",
+        "partner_title": "HS: AMICA GEN",
+        "partner_date": "2017-04-24",
+        "matched_fda": 0,
+        "fda_res_event": "",
+        "fda_date_initiated": "",
+        "fda_root_cause": "",
+        "signed_lag_partner_minus_fda_days": null
+      }
+    ]
+  },
+  "rct_benchmarking": {
+    "ctgov_locoregional_pool_total": 968,
+    "ctgov_pool_results_posted_n": 81,
+    "ctgov_pool_results_posted_pct": 8.4,
+    "ctgov_pool_by_modality": {
+      "TACE_DEB_TACE": 567,
+      "MWA": 49,
+      "RFA": 123,
+      "Y90_TARE": 142
+    },
+    "ctgov_pool_unique_tagged_n": 822,
+    "ctgov_pool_multimodality_n": 53,
+    "ctgov_pool_other_or_untagged_n": 146,
+    "ctgov_pool_by_status": {
+      "UNKNOWN": 316,
+      "COMPLETED": 303,
+      "RECRUITING": 120,
+      "TERMINATED": 68,
+      "NOT_YET_RECRUITING": 59,
+      "ACTIVE_NOT_RECRUITING": 49
+    },
+    "pivotal_5_rcts_total_enrollment": 1650,
+    "pivotal_5_rcts_enrollment_basis": "Sum of official ClinicalTrials.gov actual enrollment counts across all 5 NCT records (496+360+526+212+56 = 1,650; DOSISPHERE-01 randomized 60 with 56 mITT/CT.gov actual enrollment; SARAH recorded 496 in the registry, 467 randomized, 459 after eight consent withdrawals, and 226 in the Y-90 safety population).",
+    "pivotal_mortality_reporting_trials": [
+      "SARAH",
+      "DOSISPHERE-01"
+    ],
+    "pivotal_5_rcts": [
+      {
+        "trial": "SARAH",
+        "nct": "NCT01482442",
+        "pmid": "29107679",
+        "year": 2017,
+        "platform": "Y-90 TARE (SIR-Spheres resin)",
+        "ctgov_enrollment_n": 496,
+        "safety_n_device_arm": 226,
+        "sae_n": 174,
+        "sae_pct": 77.0,
+        "grade35_liver_dysfunction_pct": 11.1,
+        "treatment_related_deaths_n": 19,
+        "treatment_related_mortality_pct": 8.4,
+        "source": "PubMed PMID 29107679 (Lancet Oncol 2017) + CT.gov NCT01482442"
+      },
+      {
+        "trial": "SIRveNIB",
+        "nct": "NCT01135056",
+        "pmid": "29498924",
+        "year": 2018,
+        "platform": "Y-90 TARE (SIR-Spheres resin)",
+        "ctgov_enrollment_n": 360,
+        "safety_n_device_arm": 130,
+        "sae_n": 27,
+        "sae_pct": 20.8,
+        "grade35_ascites_n": 5,
+        "grade35_ascites_pct": 3.8,
+        "grade35_radiation_hepatitis_n": 2,
+        "grade35_radiation_hepatitis_pct": 1.5,
+        "treatment_related_deaths_n": null,
+        "treatment_related_mortality_pct": null,
+        "grade35_any_ae_pct": 27.7,
+        "source": "PubMed PMID 29498924 (J Clin Oncol 2018) + CT.gov NCT01135056"
+      },
+      {
+        "trial": "STOP-HCC",
+        "nct": "NCT01556490",
+        "pmid": "30111528",
+        "year": 2023,
+        "platform": "Y-90 TARE (TheraSphere glass + Sorafenib)",
+        "ctgov_enrollment_n": 526,
+        "safety_n_device_arm": 207,
+        "sae_n": 94,
+        "sae_pct": 45.4,
+        "serious_hepatic_failure_n": 10,
+        "serious_hepatic_failure_pct": 4.8,
+        "serious_ascites_n": 10,
+        "serious_gi_bleed_ulcer_n": 5,
+        "control_sae_n": 111,
+        "control_safety_n": 274,
+        "control_sae_pct": 40.5,
+        "source": "ClinicalTrials.gov v2 Posted Results (NCT01556490)"
+      },
+      {
+        "trial": "PRECISION V",
+        "nct": "NCT00261378",
+        "pmid": "19908093",
+        "year": 2010,
+        "platform": "DEB-TACE (DC Bead doxorubicin)",
+        "ctgov_enrollment_n": 212,
+        "safety_n_device_arm": 93,
+        "sae_n": null,
+        "sae_pct": null,
+        "key_safety_finding": "Significant reduction in serious liver toxicity (P < 0.001) and doxorubicin-related side effects (P = 0.0001) vs cTACE",
+        "source": "PubMed PMID 19908093 (Cardiovasc Intervent Radiol 2010) + CT.gov NCT00261378"
+      },
+      {
+        "trial": "DOSISPHERE-01",
+        "nct": "NCT02582034",
+        "pmid": "33166497",
+        "year": 2021,
+        "platform": "Y-90 TARE (TheraSphere glass, personalized vs standard)",
+        "ctgov_enrollment_n": 56,
+        "safety_n_device_arm": 56,
+        "sae_n": 14,
+        "sae_pct": 25.0,
+        "personalized_sae_pct": 20.0,
+        "standard_sae_pct": 33.3,
+        "grade35_hepatic_failure_pct": 3.6,
+        "treatment_related_deaths_n": 2,
+        "treatment_related_mortality_pct": 3.6,
+        "source": "PubMed PMID 33166497 (Lancet Gastroenterol Hepatol 2021) + CT.gov NCT02582034"
+      }
+    ]
+  }
+}
